@@ -190,7 +190,8 @@ class IntegrationTests(unittest.TestCase):
         d = json.loads((ROOT / 'EPISODE_LINKS.json').read_text())
         self.assertEqual([r['episode'] for r in d['episodes']], [f'EP{i:02}' for i in range(20)])
         for row in d['episodes']:
-            self.assertIsNone(row['remote_url'])
+            expected = (d['remote_url'] + '/blob/' + row['git_ref'] + '/' + row['local_entry']) if d['remote_url'] else None
+            self.assertEqual(row['remote_url'], expected)
             self.assertTrue((ROOT / row['local_entry']).is_file())
             self.assertTrue(row['git_ref'])
 

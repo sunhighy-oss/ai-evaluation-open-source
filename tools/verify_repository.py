@@ -10,10 +10,13 @@ ROOT = Path(__file__).resolve().parents[1]
 def verify():
     index = json.loads((ROOT / 'EPISODE_LINKS.json').read_text())
     status = json.loads((ROOT / 'OPEN_SOURCE_STATUS.json').read_text())
-    assert status['remote_url'] is None and index['remote_url'] is None
+    base = status['remote_url']
+    assert base == index['remote_url']
+    assert base is None or base == 'https://github.com/sunhighy-oss/ai-evaluation-open-source'
     assert len(index['episodes']) == 20
     for row in index['episodes']:
-        assert row['remote_url'] is None
+        expected_url = (base + '/blob/' + row['git_ref'] + '/' + row['local_entry']) if base else None
+        assert row['remote_url'] == expected_url
         assert row['git_ref'] == status['git_ref'] == index['git_ref']
         for field in ('local_entry', 'artifact'):
             path = (ROOT / row[field]).resolve()
