@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-05",
-  "phase": "offline_second_batch_final_publication_pending",
+  "phase": "published_offline_second_batch",
   "git_ref": "v0.2.2-offline",
   "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "data_kind": "synthetic_teaching_only",
@@ -67,6 +67,12 @@
       "result": "passed",
       "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484302821",
       "code_commit": "f0e476ee1024526c05f44cc4a227ceb8fa2f3a63"
+    },
+    {
+      "check": "v0.2.2_exact_tag_five_CI_jobs",
+      "result": "passed",
+      "content_commit": "3573c7363a96ae27db0438703dbc6e5f83e089d8",
+      "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484512907"
     }
   ],
   "pending_verification": [
@@ -104,25 +110,22 @@
   },
   "validation_report": "docs/VALIDATION_V020.md",
   "publication": {
-    "state": "v0.2.2_remote_tag_verification_pending",
+    "state": "public_repository_and_content_tag_verified",
     "branch": "main",
     "content_tag": "v0.2.2-offline",
-    "content_commit": null,
+    "content_commit": "3573c7363a96ae27db0438703dbc6e5f83e089d8",
     "previous_verified_content_tag": "v0.1.0-offline",
     "previous_verified_content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
-    "verified_episode_entries": 0
+    "verified_episode_entries": 20,
+    "verification": "Unauthenticated GitHub API verified public repository, immutable v0.2.2 tag and 20 episode artifacts. All five CI jobs passed for that exact tagged commit. Status metadata is maintained on main."
   },
   "ci": {
     "state": "all_five_matrix_jobs_passed",
-    "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484302821",
-    "verified_code_commit": "f0e476ee1024526c05f44cc4a227ceb8fa2f3a63",
+    "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484512907",
+    "verified_code_commit": "3573c7363a96ae27db0438703dbc6e5f83e089d8",
     "jobs": [
       {
-        "name": "test (ubuntu-24.04, 3.14)",
-        "result": "success"
-      },
-      {
-        "name": "test (windows-latest, 3.14)",
+        "name": "test (ubuntu-24.04, 3.11)",
         "result": "success"
       },
       {
@@ -130,11 +133,15 @@
         "result": "success"
       },
       {
-        "name": "test (ubuntu-24.04, 3.11)",
+        "name": "test (windows-latest, 3.14)",
         "result": "success"
       },
       {
         "name": "test (macos-latest, 3.14)",
+        "result": "success"
+      },
+      {
+        "name": "test (ubuntu-24.04, 3.14)",
         "result": "success"
       }
     ],
