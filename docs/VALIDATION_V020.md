@@ -15,3 +15,5 @@ CI矩阵已经配置为Linux Python 3.9／3.11／3.14及Windows／macOS Python 3
 旧`v0.1.0-offline`标签保留；本批计划使用独立`v0.2.0-offline`标签，各集固定链接随版本更新，发布后的验证与CI状态在main维护。
 
 补丁v0.2.1：初次[CI运行](https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47482886224)中Linux3.11／3.14和macOS3.14通过，Python3.9在Ubuntu26.04找不到可用解释器，Windows在文件检查步骤失败。修复为Ubuntu24.04、显式UTF-8文本与子进程解码、UTF-8 JSON输出和LF检出；本地用EncodingWarning升级为异常复查，不再依赖默认文本编码。新增旧终端编码回归后，共71项测试和12组固定输出通过。补丁跨平台结果待下一次远端CI核验，不覆盖初次失败记录。
+
+最终补丁v0.2.2：两处测试SQLite连接改为显式关闭后，[跨平台运行](https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484302821)五组任务全部通过，核验代码提交为`f0e476ee1024526c05f44cc4a227ceb8fa2f3a63`。Windows也通过全部71项测试与12组固定输出。新建不带本地附加文件的克隆再次验证通过，无需安装依赖。版本元数据和入口随后更新到v0.2.2；最终tag与对应提交在OPEN_SOURCE_STATUS.json中核验登记，不覆盖旧失败历史。

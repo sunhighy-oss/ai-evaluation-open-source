@@ -10,3 +10,5 @@
 6. 发布后确定问题反馈方式、贡献规则和持续集成安排。v0.2已增加轻量记录器和三项辅助函数提取；历史数据自动导入、联网执行和全套研究统计包仍未实现，也不作为当前版本的已完成功能。
 
 v0.2增加GitHub Actions自动测试矩阵：Ubuntu24.04 Python 3.9／3.11／3.14，Windows与macOS Python 3.14。使用官方[checkout](https://github.com/actions/checkout)与[setup-python](https://github.com/actions/setup-python)文档中的v7，权限仅contents:read；测试阶段不调用模型服务。CI本身需要GitHub网络及Python环境准备，不把其环境下载计作模型下载，也不称本地离线。运行结果另记验证记录。
+
+第二批完成轻量本地记录器、严格CSV分析、批量来源审计、人工核验与研究方案检查、贡献指南及CI。最终补丁v0.2.2的版本链接见main上的协作索引；五组跨平台运行的证据见[验证记录](VALIDATION_V020.md)。旧标签保留，未经授权的真实材料、联网评测及历史数据库自动导入继续不启用。

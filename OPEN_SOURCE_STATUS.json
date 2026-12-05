@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-05",
-  "phase": "offline_second_batch_patch_ready_for_publish",
-  "git_ref": "v0.2.1-offline",
+  "phase": "offline_second_batch_final_publication_pending",
+  "git_ref": "v0.2.2-offline",
   "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "data_kind": "synthetic_teaching_only",
   "implemented": [
@@ -56,13 +56,23 @@
       "command": "python3 -X warn_default_encoding -W error::EncodingWarning -m unittest discover -s tests -q",
       "result": "passed",
       "test_count": 71
+    },
+    {
+      "check": "clean_local_clone_all_checks",
+      "result": "passed",
+      "code_commit": "f0e476ee1024526c05f44cc4a227ceb8fa2f3a63"
+    },
+    {
+      "check": "five_GitHub_Actions_matrix_jobs",
+      "result": "passed",
+      "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484302821",
+      "code_commit": "f0e476ee1024526c05f44cc4a227ceb8fa2f3a63"
     }
   ],
   "pending_verification": [
     "EP02_corrected_narration_execution_by_production_session",
     "public_redistribution_rights_for_any_future_historical_material",
     "per_file_licenses_NOTICE_dependencies_before_future_code_extraction",
-    "other_Python_versions_and_clean_environment",
     "maintainer_preferred_attribution"
   ],
   "not_executed": [
@@ -94,27 +104,51 @@
   },
   "validation_report": "docs/VALIDATION_V020.md",
   "publication": {
-    "state": "v0.2.1_prepared_remote_tag_verification_pending",
+    "state": "v0.2.2_remote_tag_verification_pending",
     "branch": "main",
-    "content_tag": "v0.2.1-offline",
+    "content_tag": "v0.2.2-offline",
     "content_commit": null,
     "previous_verified_content_tag": "v0.1.0-offline",
     "previous_verified_content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
     "verified_episode_entries": 0
   },
   "ci": {
-    "state": "v0.2_initial_run_failed_patch_pending",
-    "initial_run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47482886224",
-    "initial_failures": [
-      "Python3.9 setup unavailable on Ubuntu26.04",
-      "Windows repository file-check step failed; default text encodings removed and LF checkout enforced"
+    "state": "all_five_matrix_jobs_passed",
+    "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484302821",
+    "verified_code_commit": "f0e476ee1024526c05f44cc4a227ceb8fa2f3a63",
+    "jobs": [
+      {
+        "name": "test (ubuntu-24.04, 3.14)",
+        "result": "success"
+      },
+      {
+        "name": "test (windows-latest, 3.14)",
+        "result": "success"
+      },
+      {
+        "name": "test (ubuntu-24.04, 3.9)",
+        "result": "success"
+      },
+      {
+        "name": "test (ubuntu-24.04, 3.11)",
+        "result": "success"
+      },
+      {
+        "name": "test (macos-latest, 3.14)",
+        "result": "success"
+      }
     ],
-    "matrix": [
-      "ubuntu-24.04 Python 3.9",
-      "ubuntu-24.04 Python 3.11",
-      "ubuntu-24.04 Python 3.14",
-      "windows Python 3.14",
-      "macos Python 3.14"
+    "history": [
+      {
+        "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47482886224",
+        "result": "failure",
+        "version": "v0.2.0-offline"
+      },
+      {
+        "run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47484089703",
+        "result": "failure",
+        "version": "v0.2.1-offline"
+      }
     ]
   }
 }

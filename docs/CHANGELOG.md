@@ -1,5 +1,9 @@
 # 版本记录
 
+## v0.2.2-offline
+
+修复Windows测试中的SQLite连接回收；CI会通过公开注释报告具体失败项。Linux三种Python版本与Windows／macOS五组矩阵已全部通过，干净克隆验证通过。更新逐集版本链接和交付状态，保留先前标签及失败记录。
+
 ## v0.2.1-offline
 
 修复跨平台环境问题：CI的Linux固定为Ubuntu24.04以提供Python3.9；所有文本读取和子进程解码显式UTF-8，JSON输出使用UTF-8，Git检出统一LF以稳定CSV字节摘要。新增旧终端编码回归测试。原v0.2.0-offline标签保留。
