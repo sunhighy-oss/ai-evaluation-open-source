@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_on": "2026-12-05",
   "git_ref": "v0.1.0-offline",
-  "remote_url": null,
+  "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "episodes": [
     {
       "episode": "EP00",
@@ -10,7 +10,7 @@
       "local_entry": "docs/episodes/EP00.md",
       "artifact": "README.md",
       "artifact_state": "reading_entry",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP00.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP00/evidence/v001/claims.csv",
@@ -25,7 +25,7 @@
       "local_entry": "docs/episodes/EP01.md",
       "artifact": "docs/SOURCES_AND_LIMITS.md",
       "artifact_state": "reading_entry",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP01.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP01/evidence/v001/claims.csv",
@@ -40,7 +40,7 @@
       "local_entry": "docs/episodes/EP02.md",
       "artifact": "examples/analysis.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP02.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP02/evidence/v001/claims.csv",
@@ -56,7 +56,7 @@
       "local_entry": "docs/episodes/EP03.md",
       "artifact": "templates/evaluation_record.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP03.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP03/evidence/v001/claims.csv",
@@ -71,7 +71,7 @@
       "local_entry": "docs/episodes/EP04.md",
       "artifact": "templates/evaluation_record.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP04.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP04/evidence/v001/claims.csv",
@@ -86,7 +86,7 @@
       "local_entry": "docs/episodes/EP05.md",
       "artifact": "examples/assessment.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP05.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP05/evidence/v001/claims.csv",
@@ -101,7 +101,7 @@
       "local_entry": "docs/episodes/EP06.md",
       "artifact": "docs/IMPLEMENTATION_INVENTORY.md",
       "artifact_state": "reading_entry",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP06.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP06/evidence/v001/claims.csv",
@@ -116,7 +116,7 @@
       "local_entry": "docs/episodes/EP07.md",
       "artifact": "examples/analysis.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP07.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP07/evidence/v001/claims.csv",
@@ -131,7 +131,7 @@
       "local_entry": "docs/episodes/EP08.md",
       "artifact": "examples/audit.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP08.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP08/evidence/v001/claims.csv",
@@ -146,7 +146,7 @@
       "local_entry": "docs/episodes/EP09.md",
       "artifact": "tools/scale_and_support.py",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP09.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP09/evidence/v001/claims.csv",
@@ -161,7 +161,7 @@
       "local_entry": "docs/episodes/EP10.md",
       "artifact": "templates/falsifiable_study.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP10.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP10/evidence/v001/claims.csv",
@@ -176,7 +176,7 @@
       "local_entry": "docs/episodes/EP11.md",
       "artifact": "examples/assessment_invalid.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP11.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP11/evidence/v001/claims.csv",
@@ -191,7 +191,7 @@
       "local_entry": "docs/episodes/EP12.md",
       "artifact": "examples/analysis.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP12.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP12/evidence/v001/claims.csv",
@@ -206,7 +206,7 @@
       "local_entry": "docs/episodes/EP13.md",
       "artifact": "templates/human_verification.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP13.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP13/evidence/v001/claims.csv",
@@ -221,7 +221,7 @@
       "local_entry": "docs/episodes/EP14.md",
       "artifact": "tools/scale_and_support.py",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP14.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP14/evidence/v001/claims.csv",
@@ -236,7 +236,7 @@
       "local_entry": "docs/episodes/EP15.md",
       "artifact": "tools/scale_and_support.py",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP15.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP15/evidence/v001/claims.csv",
@@ -251,7 +251,7 @@
       "local_entry": "docs/episodes/EP16.md",
       "artifact": "templates/falsifiable_study.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP16.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP16/evidence/v001/claims.csv",
@@ -266,7 +266,7 @@
       "local_entry": "docs/episodes/EP17.md",
       "artifact": "templates/human_verification.json",
       "artifact_state": "template_not_executed",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP17.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP17/evidence/v001/claims.csv",
@@ -281,7 +281,7 @@
       "local_entry": "docs/episodes/EP18.md",
       "artifact": "examples/audit.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP18.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP18/evidence/v001/claims.csv",
@@ -296,7 +296,7 @@
       "local_entry": "docs/episodes/EP19.md",
       "artifact": "examples/schedule.json",
       "artifact_state": "runnable_synthetic",
-      "remote_url": null,
+      "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/blob/v0.1.0-offline/docs/episodes/EP19.md",
       "git_ref": "v0.1.0-offline",
       "source_refs": [
         "episodes/EP19/evidence/v001/claims.csv",

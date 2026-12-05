@@ -30,4 +30,4 @@ python3 tools/scale_and_support.py
 
 一致率不是准确率；条件分母不可偷换；未知不当阴性；原始值、派生值与人工／程序修订应分开。小型化与同源配对仍是候选研究设计，没有已认证的能力保留比例，技术复核也不等于期刊录用。
 
-当前为可审阅的本地版本，尚无远端仓库或公开URL。协作状态见[OPEN_SOURCE_STATUS.json](OPEN_SOURCE_STATUS.json)，各集本地入口及版本见[EPISODE_LINKS.json](EPISODE_LINKS.json)。新写代码、文档、合成数据与模板采用Apache-2.0，适用范围及未纳入材料见许可清单。
+已发布至[GitHub公开仓库](https://github.com/sunhighy-oss/ai-evaluation-open-source)；首批内容版本为[`v0.1.0-offline`](https://github.com/sunhighy-oss/ai-evaluation-open-source/tree/v0.1.0-offline)。各集固定版本链接见下列索引；发布链接与状态在main分支维护，原内容标签保持不变。协作状态见[OPEN_SOURCE_STATUS.json](OPEN_SOURCE_STATUS.json)，各集本地入口及版本见[EPISODE_LINKS.json](EPISODE_LINKS.json)。新写代码、文档、合成数据与模板采用Apache-2.0，适用范围及未纳入材料见许可清单。

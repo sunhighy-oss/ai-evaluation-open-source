@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-05",
-  "phase": "local_offline_first_batch",
+  "phase": "published_offline_first_batch",
   "git_ref": "v0.1.0-offline",
-  "remote_url": null,
+  "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "data_kind": "synthetic_teaching_only",
   "implemented": [
     "conditional_denominators_and_coverage",
@@ -49,6 +49,11 @@
       "check": "source_manifest_recheck",
       "files": 364,
       "changed_since_inventory": 0
+    },
+    {
+      "check": "github_public_repository_and_tagged_episode_paths",
+      "result": "passed",
+      "episode_entries": 20
     }
   ],
   "pending_verification": [
@@ -56,7 +61,7 @@
     "public_redistribution_rights_for_any_future_historical_material",
     "per_file_licenses_NOTICE_dependencies_before_future_code_extraction",
     "other_Python_versions_and_clean_environment",
-    "maintainer_attribution_before_public_release"
+    "maintainer_preferred_attribution"
   ],
   "not_executed": [
     "paid_API_requests",
@@ -65,8 +70,7 @@
     "new_human_gold_labels",
     "same_origin_miniaturization_study",
     "full_cross_provider_study",
-    "full_manuscript_scientific_review",
-    "GitHub_repository_creation_or_push"
+    "full_manuscript_scientific_review"
   ],
   "candidate_modules_not_delivered": [
     "persistent_evaluation_recorder",
@@ -75,10 +79,10 @@
     "full_research_statistics_package"
   ],
   "checks": {
-    "api_calls": 0,
     "models_downloaded": 0,
     "source_tree_modified": false,
-    "raw_historical_data_redistributed": false
+    "raw_historical_data_redistributed": false,
+    "model_api_calls": 0
   },
   "handoff": {
     "production_reads": [
@@ -87,5 +91,13 @@
     ],
     "production_files_edited": false
   },
-  "validation_report": "docs/VALIDATION.md"
+  "validation_report": "docs/VALIDATION.md",
+  "publication": {
+    "state": "public_repository_and_content_tag_verified",
+    "branch": "main",
+    "content_tag": "v0.1.0-offline",
+    "content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
+    "verification": "Unauthenticated GitHub API confirmed public visibility, branch/tag commits and all 20 episode paths in tagged tree. Link metadata is maintained on main; original content tag is unchanged.",
+    "verified_episode_entries": 20
+  }
 }
