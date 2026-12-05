@@ -1,5 +1,6 @@
 import copy
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 import json
 import os
 from pathlib import Path
@@ -41,7 +42,7 @@ class LedgerTests(unittest.TestCase):
 
     def test_other_database_is_not_migrated(self):
         other = self.path.with_name('other.sqlite')
-        with sqlite3.connect(other) as db:
+        with closing(sqlite3.connect(other)) as db, db:
             db.execute('CREATE TABLE user_data(value TEXT)')
         before = other.read_bytes()
         with self.assertRaises(ValueError):
@@ -131,7 +132,7 @@ class LedgerTests(unittest.TestCase):
 
     def test_append_only_triggers(self):
         self.fill()
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             for sql in ["DELETE FROM events", "UPDATE tasks SET value='{}'", "DELETE FROM metadata"]:
                 with self.subTest(sql=sql), self.assertRaises(sqlite3.IntegrityError):
                     db.execute(sql)
