@@ -1,0 +1,12 @@
+{
+  "checked_tasks": 2,
+  "conflicts": [
+    [
+      "t1",
+      "t2"
+    ]
+  ],
+  "rules_pass": false,
+  "scope": "positive_intervals_and_resource_overlap_only",
+  "task_success": null
+}

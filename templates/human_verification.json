@@ -1,0 +1,15 @@
+{
+  "kind": "template_not_executed",
+  "claim_id": null,
+  "claim_text": null,
+  "task_scope": null,
+  "source_version_and_date": null,
+  "source_excerpt_locator": null,
+  "source_completeness": "unknown",
+  "reviewer_exposure_to_model_judgment": "unknown",
+  "initial_independent_values": [],
+  "adjudication": null,
+  "finding": "unresolved",
+  "missing_evidence": [],
+  "permitted_inference_scope": null
+}

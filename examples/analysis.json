@@ -1,0 +1,71 @@
+{
+  "labels": [
+    "positive",
+    "negative",
+    "unknown",
+    "not_applicable"
+  ],
+  "other_labels": [
+    "positive",
+    "unknown",
+    "negative",
+    "not_applicable"
+  ],
+  "scores": [
+    {
+      "record_id": "r0",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r1",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r2",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r3",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r4",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r5",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r6",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r7",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r8",
+      "question_id": "q1",
+      "score": 1
+    },
+    {
+      "record_id": "r9",
+      "question_id": "q2",
+      "score": 5
+    }
+  ],
+  "evidence": {
+    "total": 100,
+    "resolved": 80,
+    "confirmed_errors": 10
+  }
+}

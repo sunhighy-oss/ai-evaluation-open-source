@@ -1,0 +1,19 @@
+{
+  "kind": "proposed_design_not_executed",
+  "hypothesis": null,
+  "prediction": null,
+  "falsifying_observation": null,
+  "competing_explanations": [],
+  "baseline_and_changed_factors": null,
+  "held_constant_factors": [],
+  "untraceable_factors": [],
+  "task_cluster_development_ids": [],
+  "task_cluster_confirmation_ids": [],
+  "primary_endpoint_and_denominator": null,
+  "semantic_equivalence_check": null,
+  "stopping_and_unknown_rules": null,
+  "resource_and_verification_costs": null,
+  "planned_model_calls": 0,
+  "executed_model_calls": 0,
+  "observed_results": null
+}

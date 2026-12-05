@@ -1,0 +1,2929 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "source_roots": {
+    "production": "author-provided YouTube production tree (not distributed)",
+    "research": "author-provided original research tree (not distributed)"
+  },
+  "scope": "Static source inventory and selected boundary checks; hashing is not scientific certification. No raw dataset rerun.",
+  "ep19_binding": {
+    "selected_excerpt_present": true,
+    "selected_excerpt_sha256": "ebc667fbbd08f534296331aafdd7d339692455cadacae553367b2c81aa5927a9",
+    "whole_file_matches_binding": true,
+    "certifies_whole_manuscript": false
+  },
+  "files": [
+    {
+      "source": "production",
+      "path": "README.txt",
+      "sha256": "05d454e146ae9e1571bfe7dd4498721a54f554cac02dfe1de2615817b5f6f9ee",
+      "bytes": 20530,
+      "scope": "context_and_boundaries_not_publication_authorization",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "config/programme_series.json",
+      "sha256": "95cac8c6b5db0f08a1e5f4def9b5b2071cab05b8f41f29e2d1bf89262dcefa6c",
+      "bytes": 2131,
+      "scope": "context_and_boundaries_not_publication_authorization",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "planning/production_plan_v004_20261126/全季逐集方案.json",
+      "sha256": "4e987bdb1e84837abbd7045e5ebb38c27a73728ed01e3206e845f5337b754628",
+      "bytes": 55079,
+      "scope": "context_and_boundaries_not_publication_authorization",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "planning/publication_register.json",
+      "sha256": "44f97153736f290d7b320b3a18d8eb48f8ee5025231e24ffbf0e6566215ec07b",
+      "bytes": 2253,
+      "scope": "context_and_boundaries_not_publication_authorization",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "planning/season_editorial_review_20261128/本轮核稿记录.txt",
+      "sha256": "91eea481d77fb6daaaee970f9e24ca4d4629e50debee3c625e756d6371225e81",
+      "bytes": 1012,
+      "scope": "context_and_boundaries_not_publication_authorization",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C01.txt",
+      "sha256": "aa42f2339cb845bd181f7e629c50f501568eb05e322c723072b481ea6fff1645",
+      "bytes": 597,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C02.txt",
+      "sha256": "f0cc5d4d98cfbd27ad8020fe1aab7b5a10500b653008ff250aa36ed789d2303e",
+      "bytes": 86425,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C03.txt",
+      "sha256": "e2bbe0fee369ba1cda1c21e14fcd8145d51fe204b330d1740a56e6d1d6afbe65",
+      "bytes": 86438,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C04.txt",
+      "sha256": "68b92b5e984af08d0fc895bf0999f1aca0b70329a20d19a5b8b6aa3195fe8fc7",
+      "bytes": 86480,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C05.txt",
+      "sha256": "1795a65f82c6fefec8865e82f85e9cfae0faeaf14a63569e97ae8e1f2a346a2d",
+      "bytes": 86466,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C06.txt",
+      "sha256": "f41d4c0dd371abd8a61ce2bfd95e016b19e94f307037aa0c1634e63f7b003acb",
+      "bytes": 1305,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C07.txt",
+      "sha256": "7a9d28e2116602b44c1851e0981cae8acd7b48a66ca25f8fb481725219fe17d8",
+      "bytes": 1423,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C08.txt",
+      "sha256": "84310848bc9621d82cdc9ffb41d65c564ce34c82186a55f9565097722905f892",
+      "bytes": 2163,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C09.txt",
+      "sha256": "919d9e0767dbfa1770541dcc783cebaf029dec9c886decde44bcb52eb8a91d63",
+      "bytes": 2925,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C10.txt",
+      "sha256": "5abd6e92abe9db46b8ab272d7eae93a1efa95b6c0b3acbb31f352fb583ef8aa0",
+      "bytes": 592,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C11.txt",
+      "sha256": "beff4d17717fba71a8866591b0acb8b7bbc4a491f7905feabb7a096eea34903f",
+      "bytes": 1839,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/C12.txt",
+      "sha256": "0200085624c791e511e115fa30e742403ab958f5ec322976b31779e9a8bb44bf",
+      "bytes": 1323,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/claims.csv",
+      "sha256": "e200380f6ad694a1728aa0e98e40ddf23cbaa9fa37ba57f1bb0a90325d4fea1e",
+      "bytes": 2740,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/evidence/v001/source_manifest.json",
+      "sha256": "cf567f9a5b013075c325367538711e38fda2d9a41efa67719c3ad170ba218d77",
+      "bytes": 2624,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/planning/production_locked_v001/cards.json",
+      "sha256": "0ac14f9ef35207f91d793c0d309eb5ef7dfd28f8d7c8022b0dd33c06b913c09f",
+      "bytes": 3120,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/planning/production_locked_v001/content_review.json",
+      "sha256": "893760b5d6fb0ce3a1207d76b2b10a3fcf41731cd8a704e2682d3bac1da82449",
+      "bytes": 442,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/planning/production_locked_v001/manifest.json",
+      "sha256": "19c6e98cba3bda18dbcd406af1bec40b23ef3d2de3a394df52d30afcbd176841",
+      "bytes": 11421,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C01.txt",
+      "sha256": "f39c736a156934e069f192800bf3587f1b9da1f399c27ab9d91a93a45f32d79d",
+      "bytes": 475,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C02.txt",
+      "sha256": "f46a22d2ca80107c97e816a02734bf36df11c8dbee5b4d013c67bfd85f342b9a",
+      "bytes": 473,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C03.txt",
+      "sha256": "6d4fa3c9009635eeec873fe6a77f2d0b582458dba716beb408b89e0ff48e4a53",
+      "bytes": 929,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C04.txt",
+      "sha256": "f4a87a966977acd3b5f3265073b132b286c70d721bd90adbc29427595a656b0e",
+      "bytes": 843,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C05.txt",
+      "sha256": "3889dcc8205229b3b5c86198ff3f60e3eeaf8aef583def2c1e93de7832c7d4b8",
+      "bytes": 1395,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C06.txt",
+      "sha256": "e5e698fa29b12c63e7c35c8c0e2841c5776b22ec2e5e3403f87ca6a68f3d095c",
+      "bytes": 1322,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C07.txt",
+      "sha256": "4f0e1cd757cbc2550367f9e03210ea858af8b9e39f874a3886f621334f679a55",
+      "bytes": 1280,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/C08.txt",
+      "sha256": "d5bad6e82575541f552c9aff6e3f45e6a8d39754256bb13aac1342e0759af4a5",
+      "bytes": 1274,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/claims.csv",
+      "sha256": "2f916cdc14b941c62857c3a5e897119f443df1d7ef100cee99124973cee694bb",
+      "bytes": 1505,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/evidence/v001/source_manifest.json",
+      "sha256": "d9d06ec7edd187af7bbd4110b142dd185dca14eedc00dad2dc22d95a88a2313c",
+      "bytes": 1799,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/planning/production_locked_v001/cards.json",
+      "sha256": "55034d35e3c638f6cefd881087b2ceaace4d81fbe16f72f4f511342a88dd32f3",
+      "bytes": 6963,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/planning/production_locked_v001/manifest.json",
+      "sha256": "71006ac8e0715a5ef1cd102c2605180a1a40b5f54f6b0b4aebd67adc1f7080be",
+      "bytes": 28274,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/planning/production_locked_v001/narration_source.txt",
+      "sha256": "f055e8bbfa0aae4ac462a4cef12b56380f3bd2be8956bfd824db38e6f5e5709b",
+      "bytes": 6338,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP01/planning/production_locked_v001/执行说明.txt",
+      "sha256": "37cd3b98c309b5b07b71dfdf5dd66c4a09ac0d2d659e83353de82d87877e506d",
+      "bytes": 2210,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/editorial_review_v001/EP02_S01_口播稿.txt",
+      "sha256": "119d297add46211e2bea8b2f2056821737580c21187a4ab7df0e71cd4b49f9e2",
+      "bytes": 430,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/editorial_review_v001/EP02_S02_口播稿.txt",
+      "sha256": "e26c177ad5046f03a001ad70895a4840e6dbdd45cfa7f784e6b528649e8e3d52",
+      "bytes": 475,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/editorial_review_v001/EP02_口播稿.txt",
+      "sha256": "0956ba7f844a182cd69bf518f4434f4f95607c31848f580b054a410186fd73b8",
+      "bytes": 5292,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/editorial_review_v001/draft.json",
+      "sha256": "79f71821664299489466ce93c3724f05b9f2fdc617ec1fad90927fcd99489ddc",
+      "bytes": 7584,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/editorial_review_v001/review.json",
+      "sha256": "f2750b24c63be6fe6e27e78a5c3f13d3cb8938f2cb914933982126feaa26ed67",
+      "bytes": 1069,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C01.txt",
+      "sha256": "087496e460049c66dcf8ccfe8f37e937463d80fa36d893fedf68745f6c4b5541",
+      "bytes": 1358,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C02.txt",
+      "sha256": "54fa0c1eaec10de15256e3527cd211c26599230f59cf1d2516a020a863691561",
+      "bytes": 1350,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C03.txt",
+      "sha256": "c4bbd74d06472af48a0431ce24b54a5dcc579e45465537d0d02490b0104f33b2",
+      "bytes": 1320,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C04.txt",
+      "sha256": "0f2698170df45aa16c93272d69f8f445d4729dcfb6e48c732d892c35e1ba8cad",
+      "bytes": 1060,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C05.txt",
+      "sha256": "ea88dd9bade4af985662a6729e7c3663456ed885f19708b1fac9220605255a0f",
+      "bytes": 1306,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C06.txt",
+      "sha256": "602aee817bebce6a4242557a3359e38b7aa7412ff94d009f8c7c892c369f311a",
+      "bytes": 1289,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C07.txt",
+      "sha256": "11cbd9db9d53563310e632f959dc26f4e5b23f7a36f71e3c038206a890b74b59",
+      "bytes": 1068,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/C08.txt",
+      "sha256": "03dc07773da3c1e757395599a05a9a77cdbfa34587242637640cb4cbf923b61b",
+      "bytes": 1268,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/claims.csv",
+      "sha256": "d741a5c0677a5f532531acfecf82ba93819132f47712a21f65e7f026dfe57047",
+      "bytes": 1600,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/evidence/v001/source_manifest.json",
+      "sha256": "3a5634a972001008ed702dbee5606ad06ff933904f7f66ce3401b7fb4fa9e115",
+      "bytes": 1215,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/planning/production_locked_v001/content_review.json",
+      "sha256": "26668939c0aa6b41145ff3d9601ebe1d6b79962c6794d5fecf2e551c95ad6a1c",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/planning/production_locked_v001/manifest.json",
+      "sha256": "db2016d033c8e6a7322071105fb94db0e11291bdcc38b637c80beec17f2383f3",
+      "bytes": 22566,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/script/editorial_review_v001/EP03_S01_口播稿.txt",
+      "sha256": "580d82a989ba8302fb065d325e5184c4138091142c06a7be2e38909353cea8bb",
+      "bytes": 418,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/script/editorial_review_v001/EP03_S02_口播稿.txt",
+      "sha256": "2647fb45f6dcbc76594702e3632ac5a0db70c508401bc500186114c6f0a78fb2",
+      "bytes": 382,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/script/editorial_review_v001/EP03_口播稿.txt",
+      "sha256": "a4be3f177b7bc1b81ec3a579761b71298eadc2a967366f25f35ad214ad0435a3",
+      "bytes": 4791,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/script/editorial_review_v001/draft.json",
+      "sha256": "6c0d735e411247d7b0bfcf3537cade907f5d4479bb1ebaa23fa66beba72d8633",
+      "bytes": 7056,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/script/editorial_review_v001/review.json",
+      "sha256": "6d0ab2717686c6dd2194b5a44db78f17e7ade152cc59df6fe9e69a2505500e8d",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C01.txt",
+      "sha256": "74156ac4ef6a6c579c4c2a36b4cb8029542bb7713fc3bb616d513a9372dab25c",
+      "bytes": 1179,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C02.txt",
+      "sha256": "959f26b31c6aa43056bf0d1327a76fbbb70011299030b39972610b496659a797",
+      "bytes": 1177,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C03.txt",
+      "sha256": "d91fd50390fbac182ae7f69c0521d80ed24bfdbb3b03d98ed935f0cb37f33d75",
+      "bytes": 761,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C04.txt",
+      "sha256": "c724b89bdd00ca97d2da17a570295e01b6eee30ec83f2b7db5e599a068118924",
+      "bytes": 1149,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C05.txt",
+      "sha256": "51d94a308a9fa7aa47b6c846bbf4194ed5e4bf62e42fd7a3521bd7db5eaddfcc",
+      "bytes": 719,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C06.txt",
+      "sha256": "7ce4244fc556fd6d6799dfc3c922f7ffd056ee6db825e9a6b92c2613a52f992a",
+      "bytes": 1454,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C07.txt",
+      "sha256": "f3b02d76bd525a470549d7a827e17156842d640bee8d567f79e913eed3d64f3c",
+      "bytes": 1213,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/C08.txt",
+      "sha256": "a14827eb42e8aa574f99a6bc6fd9dff45ec303be0bcfb2338037be370fa9c2b1",
+      "bytes": 876,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/claims.csv",
+      "sha256": "afc340ca78db6a6cb7bb742fa48b1e7165c2de0380702a4ef7966a4a32d44bef",
+      "bytes": 1591,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/evidence/v001/source_manifest.json",
+      "sha256": "5664334599b54f7c28d8b734f06a3753ee56d6fcc576d615fac25a1bbcd586e1",
+      "bytes": 1163,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/planning/production_locked_v001/content_review.json",
+      "sha256": "4588c9fbc126f61835818c6ba146d59635ba76162ea51e4cb43721a3e3b87e54",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP03/planning/production_locked_v001/manifest.json",
+      "sha256": "5364437c25bd22a9125f320c17430609963dbd996cc7c6b468792b3117362b38",
+      "bytes": 20222,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/script/editorial_review_v001/EP04_S01_口播稿.txt",
+      "sha256": "7699ea3aae4105e7a74dea9a5681f988ab670412e7a8d5b11410569e4163f502",
+      "bytes": 496,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/script/editorial_review_v001/EP04_S02_口播稿.txt",
+      "sha256": "de44837720a4b9aa625e61f216c8f680d82d594162aae827f296ef8a1900d4d2",
+      "bytes": 490,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/script/editorial_review_v001/EP04_口播稿.txt",
+      "sha256": "770a5f22055d80888c55e952d2bef34569d72a3d11a0efc782a2474f3af4af39",
+      "bytes": 7845,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/script/editorial_review_v001/draft.json",
+      "sha256": "d560b634a655ceed149a82f2d9819263c961aae41cd3a846de706e760e5198e3",
+      "bytes": 9965,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/script/editorial_review_v001/review.json",
+      "sha256": "d95932bb7c76b2784f5d3cbed8b7c95700c567b7b69129d1d81ec9965ac5e21e",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C01.txt",
+      "sha256": "63792ff73be33a2c31a0733d66301cb01417a765e0eca1676418ad74f93edcf5",
+      "bytes": 597,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C02.txt",
+      "sha256": "49ddee998b23dec2ef307f550fe50e521260c16ba7bdc18de75209ebf17e4644",
+      "bytes": 992,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C03.txt",
+      "sha256": "93ded77df45daf996f164a1a31323c2735d26b29ab389712301f3aa4a257fc38",
+      "bytes": 881,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C04.txt",
+      "sha256": "a96bee932d266da534ec7f79825db2fa98c7eca925359c0f0241872bbb087d14",
+      "bytes": 878,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C05.txt",
+      "sha256": "c15c502b30471b8a4cdf95a870a034ebdc3874b10d823dd51a331b666c1b60d7",
+      "bytes": 1307,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C06.txt",
+      "sha256": "4f9d109e5b4fd92c0cbd15cb5813952bfe517f9494bc45fd1c59e6534ff6445e",
+      "bytes": 704,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C07.txt",
+      "sha256": "82656b7e18ffe9557b6c83873d5df6c10108659c46ac8b87dc70ee9804bff8d1",
+      "bytes": 1078,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/C08.txt",
+      "sha256": "5dba39263699b6ae9b0dff72402e6b5751d2da4bfc8ad081c02d67be0e25b37a",
+      "bytes": 1071,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/claims.csv",
+      "sha256": "c2345fa72d638eee04ac4662765c34b81b268ba6b758a27b0b928094eee8f008",
+      "bytes": 1467,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/evidence/v001/source_manifest.json",
+      "sha256": "bc76935926b1d2f001e5513118ddf0277ba53108b50ee873c3644a4ed2682811",
+      "bytes": 767,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/planning/production_locked_v001/content_review.json",
+      "sha256": "3379c1d90e137a067f846b68dbc030b3cdbfe858efa2aabb758a1044333caa2d",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP04/planning/production_locked_v001/manifest.json",
+      "sha256": "d060a931a6009a2f4d167aade7369aaeb26fc3127a40c862dd8c1885028938e1",
+      "bytes": 33378,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/script/editorial_review_v001/EP05_S01_口播稿.txt",
+      "sha256": "4bcea4b339b4a15cd9b8237b37fcdebca767473bbc427240ae7b78225ab9d0a1",
+      "bytes": 412,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/script/editorial_review_v001/EP05_S02_口播稿.txt",
+      "sha256": "f0d2bc459f0a130e6bfebaec9334a3f630934a76b896e56509ec6d440d648445",
+      "bytes": 430,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/script/editorial_review_v001/EP05_口播稿.txt",
+      "sha256": "b06cd9f6bf9475340cf8d3304fc4c62d71215b9a1d5b43d67df54e83c7f49f9f",
+      "bytes": 5377,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/script/editorial_review_v001/draft.json",
+      "sha256": "d4094d8599dbcf8c93feb3111ffa9c3260e7be9d9d2051af6124861e3c16cc00",
+      "bytes": 7601,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/script/editorial_review_v001/review.json",
+      "sha256": "da0c5027b795688731fd9f9417422387c757dbef5671c17d7a0a091087bf41a0",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C01.txt",
+      "sha256": "04a942ae5ad2db7bf5aaa8511d87decbaef01ca216bc71438a18adf7dd60a711",
+      "bytes": 1945,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C02.txt",
+      "sha256": "7b5e58afb3f3c50c7e8306b5a7f9ea6de971c1cb37a7220f31eb012d4b53ee0b",
+      "bytes": 1156,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C03.txt",
+      "sha256": "79be3c3c4f4a8a7178be1a409a9b61becb53f637b3e093ab79a1992fd6d64c0f",
+      "bytes": 846,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C04.txt",
+      "sha256": "a61fca2f6ed89ffec89a16004f2e39ca66fa4f54601ff96d4a0febdb3d4d957a",
+      "bytes": 1096,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C05.txt",
+      "sha256": "ad5f9cf9df29d752d0d7223aa24316116d9952ca24d7fdb3b0f1a9848e3bf77d",
+      "bytes": 813,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C06.txt",
+      "sha256": "4c63a7e93e51f8006de1dd56211843f8244f38dd706198e98edf2a6f0dbe2055",
+      "bytes": 1451,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C07.txt",
+      "sha256": "ad46f9810c64e826610853fc9db8a4ea0e65dd13af1b3e38572edf8ecf945832",
+      "bytes": 1034,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/C08.txt",
+      "sha256": "748e4cfc4d30458214fb3bf2edf1407990f8c2e06e86cd876f860a5049016c7d",
+      "bytes": 1967,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/claims.csv",
+      "sha256": "9ed39c9243dd7779fb565d8aa6cd33e80c74a382159d4608b2b0eaf90ae02961",
+      "bytes": 1534,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/evidence/v001/source_manifest.json",
+      "sha256": "a3215388d4233ccf794bb118740b68140ac904562aebc14fc17e30d546e2578c",
+      "bytes": 874,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/planning/production_locked_v001/content_review.json",
+      "sha256": "88f2b4d2fc5307c1a4fc8d8ad6fcf604a65e45e70117cc13f88045a3e4166466",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP05/planning/production_locked_v001/manifest.json",
+      "sha256": "7ecd0f13319a776e7969757ad3d1a547d69824a442a95fd0ee8757edb1ca0903",
+      "bytes": 22391,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/script/editorial_review_v001/EP06_S01_口播稿.txt",
+      "sha256": "c17bf7d9bf230b00972a2c6b4566270fd037e39d83f069ebd3a710b946e5b721",
+      "bytes": 472,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/script/editorial_review_v001/EP06_S02_口播稿.txt",
+      "sha256": "5dda96846bba390408ca50cca94118ae2a85efa02d557aa5a18cec20673a4e4e",
+      "bytes": 463,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/script/editorial_review_v001/EP06_口播稿.txt",
+      "sha256": "804768dd3884e9bbf7c1b547fafc69402ba67b6c3c59139164f8055c56c3eae3",
+      "bytes": 4448,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/script/editorial_review_v001/draft.json",
+      "sha256": "378b15cd21218dce6d3e6014700e59f88c3a6b0c0ecc3c00437bec06516c6717",
+      "bytes": 6778,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/script/editorial_review_v001/review.json",
+      "sha256": "b7a8dc1ef819c5fe70614830115dd10b8476059567251c3f7b0f2940551e06a3",
+      "bytes": 1036,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C01.txt",
+      "sha256": "f569a3e4208215b4ce9be8b305a7b0663f4c62c109275832b4c24b123f921925",
+      "bytes": 967,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C02.txt",
+      "sha256": "c93976e94ba60d6bc2e4bdb0731b3bcc7352159a105debb3bc07b4823f79eaaf",
+      "bytes": 796,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C03.txt",
+      "sha256": "29f53b8e8b84399ba674182f55788a255c5e2e6b5fbdbf5a2c5d5d0e1900eba0",
+      "bytes": 643,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C04.txt",
+      "sha256": "a2dc1586010cc8b67637398e048dee4049edf4ef555503ea61f603bac7235ab1",
+      "bytes": 861,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C05.txt",
+      "sha256": "46d21907f73db91f8fee43dd8c38e60f7ff369ac370281c17a18ebb29de4c776",
+      "bytes": 764,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C06.txt",
+      "sha256": "739721d41b3924cdafc92507782ce3a008a24142a35746a93d924caa2deabf86",
+      "bytes": 975,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C07.txt",
+      "sha256": "561c30e681c1d9c097f0a6a0d6a2c34ee99914163823b5ccd6417db4cf7666df",
+      "bytes": 1000,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/C08.txt",
+      "sha256": "cfbf19ffe4481238275f89ff94e3759f74832af9a987a71bf7848eb52bc0e504",
+      "bytes": 1201,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/claims.csv",
+      "sha256": "505a826939a24be9d209e3d552820beabadfa0ab8ab62ff2b618fd5b0c177d98",
+      "bytes": 1568,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/evidence/v001/source_manifest.json",
+      "sha256": "c525e0046ad0b53d7dfc30ff9b4d0461dda2532f821a250e6392525118d73f3c",
+      "bytes": 1303,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/planning/production_locked_v001/content_review.json",
+      "sha256": "b770b69bc63cd2b91e51c862220509f4376ff8de0363a7f1014f652db631ed30",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP06/planning/production_locked_v001/manifest.json",
+      "sha256": "6e3e7629db62d9bec733a42878cb3456f5f1907d6421109ddc18fd6ca7f64f08",
+      "bytes": 19119,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/script/editorial_review_v001/EP07_S01_口播稿.txt",
+      "sha256": "ef78e10e620e3c1c7f99258f937909a78417dbbab261f31f54716cd29cac2ccb",
+      "bytes": 373,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/script/editorial_review_v001/EP07_S02_口播稿.txt",
+      "sha256": "f417db16f05e6bc9f9a10b3af271e3b82a41abed01bda611ed1e6e2294b2f5d6",
+      "bytes": 396,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/script/editorial_review_v001/EP07_口播稿.txt",
+      "sha256": "9c07b57f0b444e9b69a123b8536cd33adb534bd4392591c903bc9caa84d8d43c",
+      "bytes": 5000,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/script/editorial_review_v001/draft.json",
+      "sha256": "caac65c88d014f3492a0e9576b152987004557c694096c4f1d4827db83797c96",
+      "bytes": 6860,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/script/editorial_review_v001/review.json",
+      "sha256": "ad2bee05d388cd921cd554fa93174247aa5b481c64c287e2fe4b76c59ec7b950",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C01.txt",
+      "sha256": "74569f046aa8c4500f6808850771f1595c9461118b48f115ec6fdda70e7bede0",
+      "bytes": 1505,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C02.txt",
+      "sha256": "f385c3790327aa44d19bc5c8ec1d85fb700f057b672d9f0b5a792197d72adfd7",
+      "bytes": 1413,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C03.txt",
+      "sha256": "cd20909e144d625e42423263392f3088b505a7730dc9a9b37a8907cc21087812",
+      "bytes": 1257,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C04.txt",
+      "sha256": "731d90897a61e398e19d9b07bbc62d4edc5e44e228934f76c130ef5c64c9f691",
+      "bytes": 1276,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C05.txt",
+      "sha256": "dcb5b58afb7dcbd8b76c8a281423de4ef6ba3e03ad1386af8a9c2a565ae81461",
+      "bytes": 1518,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C06.txt",
+      "sha256": "30aa6c981c62b7d073945a41db1e0c91daad5ed56bc64f526f2e885dec5f56b1",
+      "bytes": 984,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C07.txt",
+      "sha256": "cb2d755881c7069a95fbac792876b038b48069b2e862630e3ae13276c0d38906",
+      "bytes": 1294,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/C08.txt",
+      "sha256": "b01402ae2960354e174d1b2533c3755c676e025deaaef44cb92518cffdb4932f",
+      "bytes": 1509,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/claims.csv",
+      "sha256": "a17e5f97a9eedb8f8e49e4d2804186e122bc722cfbd6a97855443fe54d833bfa",
+      "bytes": 1507,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/evidence/v001/source_manifest.json",
+      "sha256": "c94d00df1f42ee79d805c2cc8838b0dca0369631ee3d27f70de663eda4ed8ca4",
+      "bytes": 424,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/planning/production_locked_v001/content_review.json",
+      "sha256": "c67c0b671bd4186d12b6079d7b9e05b3a196ab71cc72487d03796aebbd39211e",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP07/planning/production_locked_v001/manifest.json",
+      "sha256": "2635c920b994e30692314c4c483a9edfd430b5a6d41303ec43e190d0bded5307",
+      "bytes": 21141,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/script/editorial_review_v001/EP08_S01_口播稿.txt",
+      "sha256": "ee28dc3f63d2b5dd36597019be9c97b3460fd345504af4a5a2dcff8c913579a8",
+      "bytes": 418,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/script/editorial_review_v001/EP08_S02_口播稿.txt",
+      "sha256": "ffd50de0233d289fd019c831bfb898c36e81d9715528820ec9e6f31332686e2d",
+      "bytes": 421,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/script/editorial_review_v001/EP08_口播稿.txt",
+      "sha256": "0dfe52f5892d7845d59860a5af9c6b7ee3b20dedf9bad469ed3b198ee497500a",
+      "bytes": 5086,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/script/editorial_review_v001/draft.json",
+      "sha256": "85ce8eda47485afa2ad2d854b1334122736b7b3de6bd23e75d6869fb3b99940e",
+      "bytes": 7115,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/script/editorial_review_v001/review.json",
+      "sha256": "2d1d64bbfe6c7d5142c243c507e1293d1d638e682b31ff7942533d9a65e5b561",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C01.txt",
+      "sha256": "d225c2ea29de8f1c0d02422a5d9caaed0a16e11d754609be78a34e10cdcb0668",
+      "bytes": 1490,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C02.txt",
+      "sha256": "346a4611d7d7694d71a49297cdfc98cd5d9bba7e329a2c756a2594da9a320259",
+      "bytes": 935,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C03.txt",
+      "sha256": "458ffac5653ee2e430cf9b66c2cd066c5cefddaf9f44f177fa477c3b7a4a3c70",
+      "bytes": 938,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C04.txt",
+      "sha256": "4ae3083ae3f5e798dc93d31458bca2f75faae2987f56b769dea101909c6df038",
+      "bytes": 1497,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C05.txt",
+      "sha256": "41e04288709b9c39c3080def16fc2204ace88ef3fe5765dc0e1131eff4fdea45",
+      "bytes": 920,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C06.txt",
+      "sha256": "5c9d6c129eb4e686f7cb6becb6c4ae929516555d350b3d09ccf413a2022c5492",
+      "bytes": 1453,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C07.txt",
+      "sha256": "ddb8cbbbebdf6bafef19583160abba368c11d0d5a52717171c4c91cc22a82677",
+      "bytes": 939,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C08.txt",
+      "sha256": "34274e86672282a1595b1287e03f876e5d5431b70a286d2436853131167bc87a",
+      "bytes": 1007,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/C09.txt",
+      "sha256": "1de822eb9499da8a4f840283fab158df75f9c283c09923daf96df588e885baaa",
+      "bytes": 1036,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/claims.csv",
+      "sha256": "12131efd2c39d5a260bdf162c0c3d9292c16f5b7e923d8482ca97b0dd1ad023e",
+      "bytes": 1626,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/evidence/v001/source_manifest.json",
+      "sha256": "c94d00df1f42ee79d805c2cc8838b0dca0369631ee3d27f70de663eda4ed8ca4",
+      "bytes": 424,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/planning/production_locked_v001/content_review.json",
+      "sha256": "db6e6ec1df4b69a3e20170369681311fe17c1194283eba9d391658806c336c7b",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP08/planning/production_locked_v001/manifest.json",
+      "sha256": "5ad2d7e480a31b247d3c6b8e0005c4b062e2b55c6b7f41a6b12b48dfeb80dbfa",
+      "bytes": 20978,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/script/editorial_review_v001/EP09_S01_口播稿.txt",
+      "sha256": "277550318016af0d4ba93c9165784c3b3065c73215e0705eae4ba482bcf1cd0e",
+      "bytes": 419,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/script/editorial_review_v001/EP09_S02_口播稿.txt",
+      "sha256": "0a8c5f79852ef4dbb3622a5056ca95218530e6beec61e2b84d83997a4fecaa34",
+      "bytes": 383,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/script/editorial_review_v001/EP09_口播稿.txt",
+      "sha256": "669b6237766e88e0193c3984f775c9adf997324fea43c442f7ebabc52b802419",
+      "bytes": 3836,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/script/editorial_review_v001/draft.json",
+      "sha256": "28fad15edc5c50566838e24abad2332ed338fdcb40ebc3321e7afe71499221f8",
+      "bytes": 5983,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/script/editorial_review_v001/review.json",
+      "sha256": "5504a49309dc19d4273e3285b446afc8d7efeca010e2be280e9c3da2379685a8",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C01.txt",
+      "sha256": "708f5a2ff24ef7d994e912527cd6c69f17d314c1a7f99587fc7ce277bc9dad65",
+      "bytes": 1018,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C02.txt",
+      "sha256": "62cc31ba9c6d778b371c1dab4e1a2bd1bf0744cb0864ac3af6f8e4dce2664884",
+      "bytes": 747,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C03.txt",
+      "sha256": "1fb93108a2588b7aa5af023cd2a8ebfc01141c66a30fc34591cadc4927bf2bbb",
+      "bytes": 1193,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C04.txt",
+      "sha256": "5d27b703223ddf395157f82d47865c870cd25c6ccd90f5644db7affddfb03818",
+      "bytes": 1030,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C05.txt",
+      "sha256": "4d1fb255ec8fbe514f3b4f0084ed58f79dbb3375707e88052a24addf758b75f4",
+      "bytes": 971,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C06.txt",
+      "sha256": "8f29f2ac49480f1d5f2464fc52536e59f53d8e8d0bef2080e9c86c689b8d1874",
+      "bytes": 1224,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C07.txt",
+      "sha256": "524b931da66c25a114133e220e453d4f7890858c6bd8d12d842db9edcb2792f7",
+      "bytes": 849,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/C08.txt",
+      "sha256": "bd0fdf999e32961fbb3d12a0fb7d4b3c8696761dc82ce9054ef45c38444c01c1",
+      "bytes": 1221,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/claims.csv",
+      "sha256": "58adb1dd63a7db7f495feb99ce3f636c2076834c4c374a0dfd3e67e37fcef543",
+      "bytes": 1506,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/evidence/v001/source_manifest.json",
+      "sha256": "c28de1135ae19d7371266c7e85887f2fa3feaf87d4e3ea03ab79a3c8799d0943",
+      "bytes": 445,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/planning/production_locked_v001/content_review.json",
+      "sha256": "33d465fc85019b550df6d32d9ba1758984e83e5d21ff6923d5fc27127eac494b",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP09/planning/production_locked_v001/manifest.json",
+      "sha256": "cbf42fe87d5e805e928452c81f6e7f58b85af02dafbc7d491f3799763bda8e1b",
+      "bytes": 16563,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/script/editorial_review_v001/EP10_S01_口播稿.txt",
+      "sha256": "9175293a95c4bb41c4fbfe5395a4dfaaabef13e4563b9bed7d1e573c016136fe",
+      "bytes": 436,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/script/editorial_review_v001/EP10_S02_口播稿.txt",
+      "sha256": "61db1a4f5b38443f1b539a26ef758f5a13f19c19b05afb37b0d1ba64388f8504",
+      "bytes": 484,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/script/editorial_review_v001/EP10_口播稿.txt",
+      "sha256": "009e89a9777486ccf6b9f8c44b39e56f25009053fddac76e403656e428f571a3",
+      "bytes": 3867,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/script/editorial_review_v001/draft.json",
+      "sha256": "776fe632c87e0ac6e594d82b80bedc7abf7ed930af74c2e8a084249d28e56839",
+      "bytes": 6136,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/script/editorial_review_v001/review.json",
+      "sha256": "a6b8de62e5729c459146cef4f3170f0c80af0d8357baa3dd07c6d1f26e3cb6e1",
+      "bytes": 1177,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C01.txt",
+      "sha256": "599e7e16fbbd9fd9539bcedda3597e628a3e8a26f1f0f44d454cd35d35340a77",
+      "bytes": 1108,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C02.txt",
+      "sha256": "1827720ee54b94c20606e8767c569a19d9a09a9e2070350b5210423be8ff9cf5",
+      "bytes": 916,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C03.txt",
+      "sha256": "ffde2e94cdc6b04722a1f8454d2f34ae777760f8e7f3d3f8f76b446eb500b4b3",
+      "bytes": 877,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C04.txt",
+      "sha256": "202fc489f1c80992626b6393a9d6157c29a77dc5656f718ad9b68b47652339da",
+      "bytes": 1029,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C05.txt",
+      "sha256": "4f8c41d833c27ea48ede1048e7ae60e4b60b7cca3bbd98192fcaba334508a7fa",
+      "bytes": 1087,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C06.txt",
+      "sha256": "922bfbde0d5e47f0b15a69ddf5eb39ec0733bf404f2399f4f9f9f6586c3aed35",
+      "bytes": 901,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C07.txt",
+      "sha256": "6785d0ac62ba5687f272260ae83d84db14d7d5e105246fc4f16c1f745405f2d2",
+      "bytes": 863,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/C08.txt",
+      "sha256": "370dbdb9dbb353cddfc87612deed3d1bf79f2bbaf4418952b45a6f34b8209133",
+      "bytes": 1216,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/claims.csv",
+      "sha256": "4e8338834660b529577d8e00ba67242bb520a65ee21dba477b8c3f8fd92f6569",
+      "bytes": 1579,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/evidence/v001/source_manifest.json",
+      "sha256": "c28de1135ae19d7371266c7e85887f2fa3feaf87d4e3ea03ab79a3c8799d0943",
+      "bytes": 445,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/planning/production_locked_v001/content_review.json",
+      "sha256": "53a4620416525955d1a1f260c4a5e4671eac1f4633262adcba2e3899253fac6c",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP10/planning/production_locked_v001/manifest.json",
+      "sha256": "4301b3acf394f9c9c4ca7ee6b9e407be90476fd14a5bb29951c3a875b29fc98e",
+      "bytes": 16346,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/script/editorial_review_v001/EP11_S01_口播稿.txt",
+      "sha256": "d2b03cc8fa973f32c76689ff4275a055b7bce3847aaddd4429a107353e343c6a",
+      "bytes": 518,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/script/editorial_review_v001/EP11_S02_口播稿.txt",
+      "sha256": "bb2ad6e87e33ce015f09b5af13481aa3c16dd9f51dbd56bcc18c6d87a1e93b4f",
+      "bytes": 559,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/script/editorial_review_v001/EP11_口播稿.txt",
+      "sha256": "336d0f93b38fb25c9e937f34a76f96f34111f9ece48ca258a734c77cac88a528",
+      "bytes": 6277,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/script/editorial_review_v001/draft.json",
+      "sha256": "89b1ea9e276ba2c8d1c7383b7015e251afb07afad04e56093c5979233d377bbe",
+      "bytes": 8711,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/script/editorial_review_v001/review.json",
+      "sha256": "cd517ebaf3af8f0fb093a882f030b6d6e3b6974f33a944bb1a18bb8e39867b53",
+      "bytes": 1066,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C01.txt",
+      "sha256": "52a3ea830537fff90e35fb572b877fe40d92a64b23f915f5749cd912b5db7522",
+      "bytes": 1239,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C02.txt",
+      "sha256": "6e735b13f46be51a080b5280be561cf19060f9d28f8733fa2264dfd7a80b0a38",
+      "bytes": 1228,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C03.txt",
+      "sha256": "d1f8bc4d225fd7a750dc71a32ec8e1dcbb91f24b35cbbd8fe20396dec1399009",
+      "bytes": 1563,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C04.txt",
+      "sha256": "33fc9bf6696177ef41778adebb87b0fa59af4c5cf7f3fe47007ac186c14ef366",
+      "bytes": 1583,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C05.txt",
+      "sha256": "3d3af1bbb78ad94e91fa6d8df5da53471c68638304fa4084a89a036e560ed24e",
+      "bytes": 818,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C06.txt",
+      "sha256": "d890fb0d3cb29d0ee3fbe64c382318fd2bc5c9903d1f040b1e6f576b2e40c187",
+      "bytes": 1310,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C07.txt",
+      "sha256": "3bc0bff576699213ce1ffea4eb0dff2ec61f93f518a84d6a2eca56ad546ef1ab",
+      "bytes": 1222,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/C08.txt",
+      "sha256": "639f01e00513d09c666ba6ae880324616907cfe3499590bb4139bf7fbde29bb8",
+      "bytes": 959,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/claims.csv",
+      "sha256": "c51b10a28f1fde06f70f169b6da7f3ff12a87f6910b8ece5def48ef6b45f7536",
+      "bytes": 1455,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/evidence/v001/source_manifest.json",
+      "sha256": "013701c250b55a7f892f9de217dde07a5231a80f3798234665573130e7a17300",
+      "bytes": 736,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/planning/production_locked_v001/content_review.json",
+      "sha256": "94119ff74fc8b76a107fd13e54ea6219ae87ad9a73f5119f949e11db9813ba53",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP11/planning/production_locked_v001/manifest.json",
+      "sha256": "f9867be70c6b8476ab3302b18fcb9b1bf9b9ff67729153675d92b5bd00a3d114",
+      "bytes": 26341,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/script/editorial_review_v001/EP12_S01_口播稿.txt",
+      "sha256": "5dc4a812ef21fd02b448ebb2a20b7acb2e9dab6475ef116c677e28574fc3421c",
+      "bytes": 374,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/script/editorial_review_v001/EP12_S02_口播稿.txt",
+      "sha256": "04eb36fdb09705c7f6ff9a09d059f4880919bd1faa35de3dbc793d18788ac2c9",
+      "bytes": 367,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/script/editorial_review_v001/EP12_口播稿.txt",
+      "sha256": "d4f4156c96e33f2abb99ba4507e2816f05b108f9a1b9e6aa62f63d3d5ccc0780",
+      "bytes": 6625,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/script/editorial_review_v001/draft.json",
+      "sha256": "e9f4b7bee321e60208679451312ec222e4a53520ba5768bbaa2fdee0c9c3097c",
+      "bytes": 8627,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/script/editorial_review_v001/review.json",
+      "sha256": "47c3eda2b8058b95603e86b4e3e38f476d683e65b5227c4a1ac19ed5e61bfc4c",
+      "bytes": 1158,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C01.txt",
+      "sha256": "71818201013fe2047ae1ce916bf66978f10bd25eb02d021559694ae7f29801d5",
+      "bytes": 1247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C02.txt",
+      "sha256": "65bf5cbd0ed2b4a8ab6756a7e9e921c70c76941326e52dea0fc15f7ea4160e9d",
+      "bytes": 1226,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C03.txt",
+      "sha256": "0ac0858af4460f53cc795acdf79fe0fa158a6536f5c118a27201a23471ffd333",
+      "bytes": 1243,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C04.txt",
+      "sha256": "4465241f0c805f13c5693f2abb62381a21032b66b696444d906a1e2a2ffb652e",
+      "bytes": 1497,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C05.txt",
+      "sha256": "0e030f9a28841da1ce4c441653020f6577d3f215db2c74223cecfc58531399f1",
+      "bytes": 1513,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C06.txt",
+      "sha256": "5ba9796813df2168f6c3c8f8aa88b6c9a422ba48689541ee105c30c4186d5697",
+      "bytes": 743,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C07.txt",
+      "sha256": "68b3ccaa01cef4839f3fe7e31c4c2e7c933bd6d33683dda81643bf09f81b5736",
+      "bytes": 1064,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/C08.txt",
+      "sha256": "1fc0ff8086b387d4d77e469e29d786bab9f90ac4d8e60cbb754cc406ee5f75ce",
+      "bytes": 1792,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/claims.csv",
+      "sha256": "df336255ac9da55250cd03beff72fde94a905a236936dec13e15ee1764e7ef22",
+      "bytes": 1508,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/evidence/v001/source_manifest.json",
+      "sha256": "1dbfd7e44cd48189f9b2e6cc16f19eaac65eb66ab60a329b4f4f965e56852275",
+      "bytes": 807,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/planning/production_locked_v001/content_review.json",
+      "sha256": "34b7d60944a314362e7c8effde73ced6da5bdf51f7211032d9da0140e8c96a0d",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP12/planning/production_locked_v001/manifest.json",
+      "sha256": "7f0b6bac1f4aa85f38c9cadf16f2fae638bc5a70af42e15ea67c1ac0ee47e0c8",
+      "bytes": 28141,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/script/editorial_review_v001/EP13_S01_口播稿.txt",
+      "sha256": "fd5f9c4163b2c506de4d1712f6a34e0ddf8f25c1745628299600fbc0dce3444c",
+      "bytes": 370,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/script/editorial_review_v001/EP13_S02_口播稿.txt",
+      "sha256": "4df21fd9eda63a365ed8a9315bc6a189fa803ddb029b282c18e2ab90e71e3dd9",
+      "bytes": 331,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/script/editorial_review_v001/EP13_口播稿.txt",
+      "sha256": "1e1415f110f76671f39c5aa1ab2f173d7353f92d744f3180e62785e493ccfcfe",
+      "bytes": 4931,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/script/editorial_review_v001/draft.json",
+      "sha256": "849f7ce19b7b7562c9a546c517ee2aab5e0298d7bcd7e7cf069fe49005fdf5bc",
+      "bytes": 6781,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/script/editorial_review_v001/review.json",
+      "sha256": "28afbdec46923dab0b16fb4a8e4a4bc45c190de5f840a8b2368ae35e96b41fb7",
+      "bytes": 1217,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C01.txt",
+      "sha256": "a7167126fdcaf2df1bf34cd2f0e0f23732c1014761bb91332e4414f7a7968197",
+      "bytes": 1029,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C02.txt",
+      "sha256": "720db242a305d24f12d2159ad263c52616ab0df0cb7053c6688c23d60cd72685",
+      "bytes": 1024,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C03.txt",
+      "sha256": "d2548ed04451c250fc42daa0013b5cad47449ece349ae7e8e41ec2875685a358",
+      "bytes": 1047,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C04.txt",
+      "sha256": "1356596b69bede82c49827bc025d44863d12ba83d25f4a3ed605d5d0add086dd",
+      "bytes": 928,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C05.txt",
+      "sha256": "3572a880c9f6992b0813de92db9a5d829e7e25bc8497754e4222e10ee61701f0",
+      "bytes": 945,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C06.txt",
+      "sha256": "e405c4e357278818217968dbac0c359e9952f56d45241b28dde84dca46d93a97",
+      "bytes": 929,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C07.txt",
+      "sha256": "ef6236c298d292d48fbf93104d39f52c981a92e2fc305bcea50c876a2b4256c4",
+      "bytes": 731,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/C08.txt",
+      "sha256": "18f2f98317b7bd2850d1e74c622e00c6247bd7be84e8df4cf997ca00a66cbf42",
+      "bytes": 1043,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/claims.csv",
+      "sha256": "1f2c6302ea354e6924e19673326e034bd834373542973e787d8ef2692d6120ad",
+      "bytes": 1534,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/evidence/v001/source_manifest.json",
+      "sha256": "edf8bf8359531ca8d7138f15f7bfb2a2afd0a2b3042ab37453fc93c6b8a95f19",
+      "bytes": 1679,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/planning/production_locked_v001/content_review.json",
+      "sha256": "e60f616b3952d37d4adc495c50cc52fcc221f185ed527fc7ce271092bf33e576",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP13/planning/production_locked_v001/manifest.json",
+      "sha256": "1022b89bc87c123449e52829b863435d87aab0323270030b01a4f64b7d34f1f8",
+      "bytes": 21000,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/script/editorial_review_v001/EP14_S01_口播稿.txt",
+      "sha256": "4b00b07ce7e8fa92353932535fb5cdf5f324d6bd553431d694ad3a75a9fe9940",
+      "bytes": 470,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/script/editorial_review_v001/EP14_S02_口播稿.txt",
+      "sha256": "e9b29096739787f8e95279c678577b5fe6ceb6f63e39bfba6b15154486a2c3ba",
+      "bytes": 445,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/script/editorial_review_v001/EP14_口播稿.txt",
+      "sha256": "ab3b82397fa9b88ddf5d5c2732590cfddacb515ceb87ee5fa8758d5b2c396f03",
+      "bytes": 4015,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/script/editorial_review_v001/draft.json",
+      "sha256": "8f74901d9e7d966ad08561ff61538ee39c40bdf109a9c7dbe08f704586fe04a4",
+      "bytes": 5926,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/script/editorial_review_v001/review.json",
+      "sha256": "1feaa8dc5b69bd79c30e126b837f9f602134fb4b26e92596fd48fdbb91e65613",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C01.txt",
+      "sha256": "7171f5c25134503777b44b7b7b84caf7dc8f7a165692ae288c34d66d41abf542",
+      "bytes": 777,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C02.txt",
+      "sha256": "be7036bf84f626914a588a40df3b8691fbfd23e26a20d0ad34f5651e6a7bbcac",
+      "bytes": 949,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C03.txt",
+      "sha256": "41e3c179889765b3e6541f057d3dba661059e115f2a1e48918fed28f8f52bbac",
+      "bytes": 1094,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C04.txt",
+      "sha256": "113b5d008a2c5d8a8fc852d7e4941692f7e04dda459e14fa77a844a302e56864",
+      "bytes": 1117,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C05.txt",
+      "sha256": "2c138aefe251634ac804d350f528f4521efad02fa01b3ade24f4711f17d12e87",
+      "bytes": 1115,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C06.txt",
+      "sha256": "aaaaaef59aaaf62f4bd56759890c2f9f6d1d60358f2f97efd0364ec8858b9a5b",
+      "bytes": 1231,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C07.txt",
+      "sha256": "2d1d72b7bf2ff1cf6cff5e7341348a58c4bf33f24bc52068d24263397df24cb9",
+      "bytes": 1243,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/C08.txt",
+      "sha256": "33c73ba7232a5d5ddceec389b600280c9283074805980724e1f3d8d2fe5c200c",
+      "bytes": 980,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/claims.csv",
+      "sha256": "f02d65c8b24e1f609d653da70be2a886a248fa2d2f945656c15a4429146c8bd4",
+      "bytes": 1508,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/evidence/v001/source_manifest.json",
+      "sha256": "3d2280f736c7103144d3827fb80c8a3a308556f89755fbb884e1992323de9523",
+      "bytes": 787,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/planning/production_locked_v001/content_review.json",
+      "sha256": "217b0c33a50c3e0521e97a10344520f824a85ee2e4d2ff2c42d5a934fbf80c4c",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP14/planning/production_locked_v001/manifest.json",
+      "sha256": "836283bdd1e9957ee99c0f0df5f76ee87aa5d64c707968fe4540f5c184c4cedb",
+      "bytes": 18040,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/script/editorial_review_v001/EP15_S01_口播稿.txt",
+      "sha256": "b197dfe27697ee30cf38a010f4b6d07cbc2ad7e643bebb8480d1430b9bbdec1a",
+      "bytes": 314,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/script/editorial_review_v001/EP15_S02_口播稿.txt",
+      "sha256": "762359e4bee8e4acf9d040f761ad8fce855955e21c5b725521b58ffd2c21790d",
+      "bytes": 334,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/script/editorial_review_v001/EP15_口播稿.txt",
+      "sha256": "c400e38c33874d4b5dca7e80499b3cbda1955d0bb8d1001babed3011a05ce666",
+      "bytes": 4770,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/script/editorial_review_v001/draft.json",
+      "sha256": "0da72296c33ea02e7ff53adcf31ea8d4d3c7e4a5457a603c2f189215861ab0e0",
+      "bytes": 6769,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/script/editorial_review_v001/review.json",
+      "sha256": "bf830ec516f5f0175066e0eec75acc3fb7f355eede533f85069423a5c738ef40",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C01.txt",
+      "sha256": "a0ad7bcb5ec281401e73b2a77fbe08a4e6263096b3ddacacaea9d7600a123c99",
+      "bytes": 1356,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C02.txt",
+      "sha256": "ebb086e280fb549d39c38a3f6de2779fa318a5c38508acdfd7ed9d115619d8db",
+      "bytes": 922,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C03.txt",
+      "sha256": "680caf3229e8636e272f80261a8c260bc23529ac5326976f4d13fad07eb4f52b",
+      "bytes": 874,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C04.txt",
+      "sha256": "69f1fd1821c13a2412e12609bb931c3e9cfe16113c5d8b4e5998adaa1b3569d5",
+      "bytes": 1338,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C05.txt",
+      "sha256": "dcc89a587f77332d9d18627cc893fcd87ef068ffdfc8b5318a28e076f99ef41f",
+      "bytes": 909,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C06.txt",
+      "sha256": "80fbe8a925d1a641ac2e4d2eae44ff8ec1cf4ce74c81fb9c69c00b370d8e5c77",
+      "bytes": 1257,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C07.txt",
+      "sha256": "d242b7c55209c47aa9b98ffa98d8e6196bc3ccd6b182e46b7759bc04a90a96fa",
+      "bytes": 691,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/C08.txt",
+      "sha256": "6f123006be6f89f2c0492c794a83f631e92c26c19f74c38347e0160c571a0fe3",
+      "bytes": 921,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/claims.csv",
+      "sha256": "3cce464caad74270bf8314e4d8d5bf9f237cab798de6fe502f4f4d190d4ff1a8",
+      "bytes": 1519,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/evidence/v001/source_manifest.json",
+      "sha256": "689467edf803f2b22a4d4309c708b4eb7418917013f5892e1f2d80848dca5e4b",
+      "bytes": 1598,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/planning/production_locked_v001/content_review.json",
+      "sha256": "00c0253cc26b2a46a798e222a1a9a4a9a6982e569b32fca6a3fe1f18e1b75b17",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP15/planning/production_locked_v001/manifest.json",
+      "sha256": "27bb4d43eab20f52486c44da26b15ce7b9e688abf5c123051f3bd9e90e4d1a12",
+      "bytes": 20489,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/script/editorial_review_v001/EP16_S01_口播稿.txt",
+      "sha256": "335a19f49aad74a99e903202c8540dcca5798471ae3b5e67053b22f644f722f8",
+      "bytes": 403,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/script/editorial_review_v001/EP16_S02_口播稿.txt",
+      "sha256": "8e1f174ae5dce0e52c928f471df289f1d9b0c4e82ee979e0baf124d1d31b6b4f",
+      "bytes": 367,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/script/editorial_review_v001/EP16_口播稿.txt",
+      "sha256": "e7f39b5827dc0797544d889e5742c1a096a76d42067aee41da401fcf94c273f5",
+      "bytes": 4612,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/script/editorial_review_v001/draft.json",
+      "sha256": "ce03c1b87c33edeed9e90db5b9fc204c00b4e3bfb447228918a128f7f15f3bc6",
+      "bytes": 6723,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/script/editorial_review_v001/review.json",
+      "sha256": "cba6e6ad04fae87cff431eb7a670560a8a2ef2782b1924b1e5d371ece686f3a5",
+      "bytes": 1091,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C01.txt",
+      "sha256": "8af0d59ad9e69570d44d0a9db367cd5d627a8e9a93ba06ddbec929279f4aea58",
+      "bytes": 983,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C02.txt",
+      "sha256": "e64a9797aa695639e2910a12d86ccf8fa5fe9534cd6101fa644b58d2d34c0d8e",
+      "bytes": 970,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C03.txt",
+      "sha256": "9f4ef6ff532391da15fd97e54aab49ce19315f23ed58a94096591d554a295b6b",
+      "bytes": 1051,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C04.txt",
+      "sha256": "6c83e36be477ab3437be7b3104cd1e0e5d9a2c2603aab2295b0536eecbbf3d9b",
+      "bytes": 757,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C05.txt",
+      "sha256": "18bde207920b931b3f9e1b074571c296a0484947fe371ac78c8f0e006954778a",
+      "bytes": 811,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C06.txt",
+      "sha256": "533662de8b01f043bd05b114f56a65c758a4d442b58805315717327b0e02247c",
+      "bytes": 752,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C07.txt",
+      "sha256": "9d00a51fcb1f0b4bfd7ef316325084ce1130385263af133ff693235048365d71",
+      "bytes": 1013,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/C08.txt",
+      "sha256": "abb8ee2375a3838d44f3e3cf74b51d7852c73bc1cdc0146f073ad0757e34b8fc",
+      "bytes": 909,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/claims.csv",
+      "sha256": "4c259b2ed6f5504008165a2cbcff462b011058480650290b5b976d457d7dfcb9",
+      "bytes": 1498,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/evidence/v001/source_manifest.json",
+      "sha256": "ac548f100a2eaa574f308ae85782d3406586ef548dab204103acb71d9726bb90",
+      "bytes": 1235,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/planning/production_locked_v001/content_review.json",
+      "sha256": "8fccecce201101591c774a773bcebe5f8b1e3b3bdebe1df5de59838ff4448b21",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP16/planning/production_locked_v001/manifest.json",
+      "sha256": "b26d483aef621ff2e42b04bc3596503acf42861ddc6089d9db988c3856769a11",
+      "bytes": 20406,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/script/editorial_review_v001/EP17_S01_口播稿.txt",
+      "sha256": "ba3fe101509e34ceea7894f3c6c862194174039f964b0eb1554ecaad5ffe14f9",
+      "bytes": 439,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/script/editorial_review_v001/EP17_S02_口播稿.txt",
+      "sha256": "2d995eaca205e56b8e3de808900ca75ae11927c94700309f6793571b6f5b36d2",
+      "bytes": 391,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/script/editorial_review_v001/EP17_口播稿.txt",
+      "sha256": "c947ef8811ed807bd6696f0ced9564a9d7e1a7523602d61f25c938b1b4adb163",
+      "bytes": 4285,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/script/editorial_review_v001/draft.json",
+      "sha256": "1c50ebf91bd52677b07f817127c0e936a1a00f8aeb765eac9fcf2f446aaf9f77",
+      "bytes": 6390,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/script/editorial_review_v001/review.json",
+      "sha256": "5d6cbfee8d28c8cfcde1ab0a0d84012cf7efdc3e173d43c7dc598731ae141ebc",
+      "bytes": 1048,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C01.txt",
+      "sha256": "2460e4e331c29f3b22036a653b80334b76983c8eb70aaa1f26550ad5a42ca143",
+      "bytes": 1049,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C02.txt",
+      "sha256": "0f5f9b5c4990db29bd7fb28987704a9bf9cf3474f44e7480240dbc3d055b05d5",
+      "bytes": 670,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C03.txt",
+      "sha256": "c44f8f7539d9e1ebd4f2d78068f03864358ec27ff4c22b10e371849bcdf988f6",
+      "bytes": 970,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C04.txt",
+      "sha256": "76eb2326ca0689488ceb39b0793efa67e1ac29f10be031e8f49d78dfebaa0142",
+      "bytes": 1395,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C05.txt",
+      "sha256": "91bd418306bb4b0a15d2774f17fbb61de781d45afd25235354b9e7a70f347e8c",
+      "bytes": 674,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C06.txt",
+      "sha256": "0475aa7e4cdbec3fbe0286dd8e0d1ddde033159bda2933409cc320b9fcbd0823",
+      "bytes": 875,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C07.txt",
+      "sha256": "09dda8158820c0b03a3e56d88e2ae1c5b0e5854e0f009af64ae6dec75f9edb40",
+      "bytes": 854,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/C08.txt",
+      "sha256": "9cdd773fd92bb86ef5ee0a503c91398a053e055f761e5407ee527acf5ca7624c",
+      "bytes": 1284,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/claims.csv",
+      "sha256": "8d44572c902286ddef529c0092f6e658ba5fcf59757e780adda7c482ff40fa08",
+      "bytes": 1555,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/evidence/v001/source_manifest.json",
+      "sha256": "b39d6aa3356caa22976b9d5996b4cc1a2ce06715e2c566011ebc4453385d1e80",
+      "bytes": 1615,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/planning/production_locked_v001/content_review.json",
+      "sha256": "ff4bb189e1263b170989c7083c6f39be21178f5894b1d517bd8a585986b86c26",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP17/planning/production_locked_v001/manifest.json",
+      "sha256": "ee8bb477eeca1e52ddd7ff7130bb746b742cc802c9eb34f5e729e9e65ca131a2",
+      "bytes": 19162,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/script/editorial_review_v001/EP18_S01_口播稿.txt",
+      "sha256": "645cb29b3e48b1a424589de9783499337af6577215c81979a9f603132520e095",
+      "bytes": 379,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/script/editorial_review_v001/EP18_S02_口播稿.txt",
+      "sha256": "9827d89769139d86dfc9cb49ca18d7ca2735e71cf9542c975535400fe391d793",
+      "bytes": 359,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/script/editorial_review_v001/EP18_口播稿.txt",
+      "sha256": "216ed16732b69112305d52a0de467d9a1dedb54c67bbd947c7566d021c4ba1c5",
+      "bytes": 4987,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/script/editorial_review_v001/draft.json",
+      "sha256": "65eca622d296a491e0e907ae672057c23bc4139b4ebf5fb8c5edcbf975ab7a30",
+      "bytes": 6776,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/script/editorial_review_v001/review.json",
+      "sha256": "fd76fdcd14f3c47262be67369ea334084ae7ba9a8b0a93f6092abeb956e3fef3",
+      "bytes": 934,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C01.txt",
+      "sha256": "7ae2b21d3515b7a0d12a3e72cb713518af6dc1ca0e64dad115a6f75b667962d7",
+      "bytes": 1173,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C02.txt",
+      "sha256": "20f82bcee7d341d1aa7992749f5d61ca11a680676df6e9b17696f9855d1eda58",
+      "bytes": 998,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C03.txt",
+      "sha256": "86ca71b6e6dce0a24211e57024c3bb31ab8af0b10859eaaca6aabb98ad8aed04",
+      "bytes": 1019,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C04.txt",
+      "sha256": "7761bd73f37c074eb1947a89728d0e4a03e56fe554b47fb47108be0bcdd0b8da",
+      "bytes": 1780,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C05.txt",
+      "sha256": "2e6f1bbbcf0403035e28a6af73502ced00e0735babfd34d2b498dae2887218d4",
+      "bytes": 1341,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C06.txt",
+      "sha256": "7c7cc10d9c93a4015fa5d6c5e28b5711bf0a9f2df463c06c4c63979751bc4ed4",
+      "bytes": 1498,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C07.txt",
+      "sha256": "1daf77cb19f276c18181cf0221a03c1b222c473aa5b8e7cca288c7d4a4a4a7ae",
+      "bytes": 1443,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C08.txt",
+      "sha256": "0cdbe2f9eae241031f54910f7bb08f0b4d73dbddce4022c472655fa7a216d805",
+      "bytes": 1068,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/C09.txt",
+      "sha256": "ae2d92b19b8f7413cbf1f6d86f57ffccee3c6d6cb2b8ce2f2f2e23e0df534663",
+      "bytes": 903,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/claims.csv",
+      "sha256": "f6d5070442eaee3112895c43194f381bc50c85976822ff2f7500fc7d95a69ffa",
+      "bytes": 1673,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/evidence/v001/source_manifest.json",
+      "sha256": "0cf1004bdb6c690dda11442175c5a8662aea49b2970c9889a2ac0eee104b8cc7",
+      "bytes": 875,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/planning/production_locked_v001/content_review.json",
+      "sha256": "6ba5579f19af36898dc24035f673b4c561246b409dbebde49e02b99be3a6411c",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP18/planning/production_locked_v001/manifest.json",
+      "sha256": "1bb41e16f97c9255d3795b73b9fdd4c58c5b92fe207edebbdc280a8a69616ad3",
+      "bytes": 21721,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/script/editorial_review_v001/EP19_S01_口播稿.txt",
+      "sha256": "fa04a51bf8b8647753b91287afb85e82c99ddcd17c369f36ad7080c4056fb5ae",
+      "bytes": 442,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/script/editorial_review_v001/EP19_S02_口播稿.txt",
+      "sha256": "78327400228ea7e23c31692e0de65b54bb63ae102c7f8357663389e203ea45c8",
+      "bytes": 448,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/script/editorial_review_v001/EP19_口播稿.txt",
+      "sha256": "617c387b8b76802d040dab3b97ec4f5014a3dc8a2e7dc6288d7df1ea0e7fd8e7",
+      "bytes": 6963,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/script/editorial_review_v001/draft.json",
+      "sha256": "20d21cb514d294b87db7512684a3c8d88c5aeba78691c584d2972533dbe1a02c",
+      "bytes": 8916,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/script/editorial_review_v001/review.json",
+      "sha256": "2bd9027485275c76429e8fc6f59c4dae704942b43b66c2d215a0355ae5b3fada",
+      "bytes": 1099,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C01.txt",
+      "sha256": "f34cbcb464e6e66811a39c6400bfaa2bcf218e63d6d00e8c98f620b29fc8c439",
+      "bytes": 891,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C02.txt",
+      "sha256": "e89f3ce50e230a6bb8b9a91f058c9d38fead2919ee2b584a6dee67af724d3974",
+      "bytes": 1026,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C03.txt",
+      "sha256": "d0cb6531167b18b46b0b132dfcc80e8523882b936b1b13a5c5a8a266a8169dc4",
+      "bytes": 1156,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C04.txt",
+      "sha256": "55f2065bac022e35b4715f772bc67d25c75f099b2a428733e1f3524567d9b495",
+      "bytes": 544,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C05.txt",
+      "sha256": "302c77664af0104a4a539955948da59a295128b3c74ca0f3170ae3381e75d7d5",
+      "bytes": 1135,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C06.txt",
+      "sha256": "a6191898846ff0cb74d5f72abc5916292f1eada38a5d791a9c188a3b87070b82",
+      "bytes": 1193,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C07.txt",
+      "sha256": "222590176b65a11c003259e4c6758df673635674320444dd9503f1dbd8fd76eb",
+      "bytes": 891,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C08.txt",
+      "sha256": "37ca044f8f16c4d60d88abeb9fe4f4e40c7c202c75698923985e6da098466dd2",
+      "bytes": 1151,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C09.txt",
+      "sha256": "d126f4694ea0a4c194421ba52e445112f580231b0cb49dc374403144cafd97b6",
+      "bytes": 950,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/C10.txt",
+      "sha256": "f542d98118d04475736ec8459d371a2f4dfd61a496c4b2587da4eb9d797a6944",
+      "bytes": 1045,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/claims.csv",
+      "sha256": "d17e03a63a16a012edd15bddbc0bed5eaeb7412f4c416589da66f47a2bf3b0e3",
+      "bytes": 1964,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/evidence/v001/source_manifest.json",
+      "sha256": "3c3ab61325c28350e5d8a30028bea838504f2a68a941758fad4d493f128b892e",
+      "bytes": 1106,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/planning/production_locked_v001/cards.json",
+      "sha256": "1380dcca1f68de8b13cefa7dcadacb72abbcb19ed76e5c704b9038272ff2a093",
+      "bytes": 3845,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/planning/production_locked_v001/content_review.json",
+      "sha256": "39e4ef2d2525025b3b29f8864aed28572dd4d3c5792aeba00e9ac4c362f6c516",
+      "bytes": 247,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/planning/production_locked_v001/manifest.json",
+      "sha256": "d76e09799c26427bbe21eecb4f2d66f60af93e90e0e6de8be7dcc0e3b5adc94e",
+      "bytes": 29358,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP19/planning/production_locked_v001/source_material_binding.json",
+      "sha256": "b8ffb6617b1c5d60ab84348ea726658735b59a17a8f25bf7dcb54afc67dc4e3f",
+      "bytes": 1192,
+      "scope": "episode_reference_not_raw_data_rerun",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/script/production_extract_v001/EP00_口播稿.txt",
+      "sha256": "375a2a5fa0073c5e54cdc782cd5fe9854f134ef3202af4d04570429921363077",
+      "bytes": 2481,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP00/script/production_extract_v001/curation_manifest.json",
+      "sha256": "2330753ddcdf46050bfc040febb64a5a1411746ad19d83e6a5a89c50eeee6bb5",
+      "bytes": 5343,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/planning/production_locked_v002/content_review.json",
+      "sha256": "4e5e7eb6a34e6d890359b87ebebd1270596139a86199121b5766e03e98195986",
+      "bytes": 1392,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/planning/production_locked_v002/manifest.json",
+      "sha256": "9d7cca2342790cabde91aca3ed263949121441ac6abd73cd59c30791c6d0bbed",
+      "bytes": 23398,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/planning/production_locked_v002/preflight.json",
+      "sha256": "61230cd4f1aeb41d8d43d55df12d40d3358b09ed0e6f474d69b20efb8973d09f",
+      "bytes": 109,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "production",
+      "path": "episodes/EP02/script/record_slots_correction_v002/EP02_口播稿.txt",
+      "sha256": "17d8cfac2c0e64cea99d0b67b5e71090ddbe322d7e1b9fc00731428cf88c8a14",
+      "bytes": 5436,
+      "scope": "selected_current_correction",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "README.md",
+      "sha256": "56d94665c854f8cd6bfc8f31345a963cc26270edd792613ec70bc1e743956207",
+      "bytes": 3092,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "LICENSE",
+      "sha256": "c910d117ca927efde9fbf57f30571692d7f740f2a09e6112c8a378bcef6af094",
+      "bytes": 11346,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/edge_eval/storage.py",
+      "sha256": "de46bed1af88f85121c5445719c6c1bf2d45231c01fe899f9b8e55a9a764cdb4",
+      "bytes": 13880,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/edge_eval/analysis.py",
+      "sha256": "0df3644eb6e5bdc6f40ed498c6e135f71a74d5d074d3234fcba79e825d37c9b7",
+      "bytes": 11141,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/edge_eval/judge.py",
+      "sha256": "82db54f2683936c089bc4155abd1ffb6cf7ed764edfc96dce7ff1049d54167b6",
+      "bytes": 16395,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/analyze_four_conditions.py",
+      "sha256": "c7346a1b007e1a5cd7940e727e2018f7d3f23b7724fb9c56218a6a575b0f9f16",
+      "bytes": 14073,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/audit_four_condition_evidence.py",
+      "sha256": "bb0f021528b6b980d67077b72d0d43726ec41065972f1196d72ba8b1e92c1821",
+      "bytes": 2765,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/analyze_paper_mechanisms.py",
+      "sha256": "a97d9c132738b942e4663808016ae75667576c12b109d4d6469e942f04ecce57",
+      "bytes": 33189,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/src/factuality_v2.py",
+      "sha256": "5aea9f47c3e1828f80e088f7a8d4f15d70e32c0e67ca62927f7f5deac290a3d2",
+      "bytes": 23234,
+      "scope": "implementation_inventory_static_read_only",
+      "redistributed": false
+    },
+    {
+      "source": "research",
+      "path": "results/paper/draft1_revised.md",
+      "sha256": "04f9c847990e557a83fb4a1dfc6cffa8ef3683f29732aa2cd239903cf9d81a23",
+      "bytes": 132107,
+      "scope": "EP19_C07_selected_configuration_paragraph_and_EP02_record_counts_only",
+      "redistributed": false
+    }
+  ]
+}

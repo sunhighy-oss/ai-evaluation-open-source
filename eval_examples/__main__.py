@@ -1,0 +1,44 @@
+"""JSON-in / JSON-out interface. Exit 0 pass, 1 rule finding, 2 invalid input."""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .core import (strict_json, validate_assessment, check_schedule, audit_record,
+                   labels_summary, agreement, weighted_scores, error_bounds, require)
+
+
+def analyze(obj):
+    require(isinstance(obj, dict) and set(obj) == {"labels", "other_labels", "scores", "evidence"},
+            "analysis requires labels, other_labels, scores, evidence")
+    require(all(isinstance(obj[k], list) for k in ("labels", "other_labels", "scores")),
+            "labels and scores must be arrays")
+    e = obj["evidence"]
+    require(isinstance(e, dict) and set(e) == {"total", "resolved", "confirmed_errors"},
+            "invalid evidence counts")
+    return {"labels": labels_summary(obj["labels"]),
+            "paired": agreement(obj["labels"], obj["other_labels"]),
+            "weights": weighted_scores(obj["scores"]),
+            "error_bounds": error_bounds(**e)}
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="离线教学检查器；通过不认证任务成功或事实真值")
+    parser.add_argument("command", choices=["analyze", "assessment", "schedule", "audit"])
+    parser.add_argument("input", type=Path)
+    args = parser.parse_args(argv)
+    try:
+        obj = strict_json(args.input.read_text(encoding="utf-8"))
+        func = {"analyze": analyze, "assessment": validate_assessment,
+                "schedule": check_schedule, "audit": audit_record}[args.command]
+        result = func(obj)
+    except (ValueError, TypeError, KeyError, OSError, OverflowError) as exc:
+        print(json.dumps({"error": str(exc)}, ensure_ascii=False), file=sys.stderr)
+        return 2
+    print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+    return 1 if result.get("rules_pass") is False or result.get("local_links_pass") is False else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

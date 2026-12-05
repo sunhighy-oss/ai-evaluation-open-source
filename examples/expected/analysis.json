@@ -1,0 +1,55 @@
+{
+  "labels": {
+    "total": 4,
+    "positive": 1,
+    "negative": 1,
+    "unknown": 1,
+    "not_applicable": 1,
+    "determinate_coverage": {
+      "numerator": 2,
+      "denominator": 4,
+      "value": 0.5
+    },
+    "conditional_positive_rate": {
+      "numerator": 1,
+      "denominator": 2,
+      "value": 0.5
+    }
+  },
+  "paired": {
+    "planned_pairs": 4,
+    "common_binary_coverage": {
+      "numerator": 1,
+      "denominator": 4,
+      "value": 0.25
+    },
+    "agreement": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0
+    },
+    "accuracy": null
+  },
+  "weights": {
+    "records": 10,
+    "question_ids": 2,
+    "record_mean": 1.4,
+    "equal_question_mean": 3
+  },
+  "error_bounds": {
+    "total": 100,
+    "resolved": 80,
+    "unknown": 20,
+    "lower": {
+      "numerator": 10,
+      "denominator": 100,
+      "value": 0.1
+    },
+    "upper": {
+      "numerator": 30,
+      "denominator": 100,
+      "value": 0.3
+    },
+    "kind": "finite_set_logical_bounds_not_confidence_interval"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "template_not_executed",
+  "task_id": null,
+  "question_id_with_version": null,
+  "condition_version": null,
+  "selected_attempt": null,
+  "attempts": [],
+  "generation_state": "unknown",
+  "request_evidence": null,
+  "response_evidence": null,
+  "acceptance_state": "unknown",
+  "raw_assessment": null,
+  "derived_label": "unknown",
+  "derivation_rule_version": null,
+  "revisions": [],
+  "independent_reference": null
+}

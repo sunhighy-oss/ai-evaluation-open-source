@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-05",
+  "git_ref": "v0.1.0-offline",
+  "remote_url": null,
+  "episodes": [
+    {
+      "episode": "EP00",
+      "topic": "这趟AI探索，我们准备看什么",
+      "local_entry": "docs/episodes/EP00.md",
+      "artifact": "README.md",
+      "artifact_state": "reading_entry",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP00/evidence/v001/claims.csv",
+        "episodes/EP00/evidence/v001/source_manifest.json",
+        "episodes/EP00/planning/production_locked_v001/manifest.json",
+        "episodes/EP00/script/production_extract_v001/EP00_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP01",
+      "topic": "我为什么带着旧电脑，走进AI世界",
+      "local_entry": "docs/episodes/EP01.md",
+      "artifact": "docs/SOURCES_AND_LIMITS.md",
+      "artifact_state": "reading_entry",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP01/evidence/v001/claims.csv",
+        "episodes/EP01/evidence/v001/source_manifest.json",
+        "episodes/EP01/planning/production_locked_v001/manifest.json",
+        "episodes/EP01/planning/production_locked_v001/narration_source.txt"
+      ]
+    },
+    {
+      "episode": "EP02",
+      "topic": "一万多条记录，为什么不等于一万多道题",
+      "local_entry": "docs/episodes/EP02.md",
+      "artifact": "examples/analysis.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP02/evidence/v001/claims.csv",
+        "episodes/EP02/evidence/v001/source_manifest.json",
+        "episodes/EP02/planning/production_locked_v001/manifest.json",
+        "episodes/EP02/script/record_slots_correction_v002/EP02_口播稿.txt",
+        "episodes/EP02/planning/production_locked_v002/content_review.json"
+      ]
+    },
+    {
+      "episode": "EP03",
+      "topic": "AI没回答，到底算不会，还是没收到",
+      "local_entry": "docs/episodes/EP03.md",
+      "artifact": "templates/evaluation_record.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP03/evidence/v001/claims.csv",
+        "episodes/EP03/evidence/v001/source_manifest.json",
+        "episodes/EP03/planning/production_locked_v001/manifest.json",
+        "episodes/EP03/script/editorial_review_v001/EP03_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP04",
+      "topic": "同一份回答，换个打分办法会怎样",
+      "local_entry": "docs/episodes/EP04.md",
+      "artifact": "templates/evaluation_record.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP04/evidence/v001/claims.csv",
+        "episodes/EP04/evidence/v001/source_manifest.json",
+        "episodes/EP04/planning/production_locked_v001/manifest.json",
+        "episodes/EP04/script/editorial_review_v001/EP04_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP05",
+      "topic": "格式全对，为什么事情还是没办成",
+      "local_entry": "docs/episodes/EP05.md",
+      "artifact": "examples/assessment.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP05/evidence/v001/claims.csv",
+        "episodes/EP05/evidence/v001/source_manifest.json",
+        "episodes/EP05/planning/production_locked_v001/manifest.json",
+        "episodes/EP05/script/editorial_review_v001/EP05_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP06",
+      "topic": "我怎样回头检查自己的AI评测",
+      "local_entry": "docs/episodes/EP06.md",
+      "artifact": "docs/IMPLEMENTATION_INVENTORY.md",
+      "artifact_state": "reading_entry",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP06/evidence/v001/claims.csv",
+        "episodes/EP06/evidence/v001/source_manifest.json",
+        "episodes/EP06/planning/production_locked_v001/manifest.json",
+        "episodes/EP06/script/editorial_review_v001/EP06_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP07",
+      "topic": "两个AI都说对，就真的对了吗",
+      "local_entry": "docs/episodes/EP07.md",
+      "artifact": "examples/analysis.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP07/evidence/v001/claims.csv",
+        "episodes/EP07/evidence/v001/source_manifest.json",
+        "episodes/EP07/planning/production_locked_v001/manifest.json",
+        "episodes/EP07/script/editorial_review_v001/EP07_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP08",
+      "topic": "这个分数，真的是AI给的吗",
+      "local_entry": "docs/episodes/EP08.md",
+      "artifact": "examples/audit.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP08/evidence/v001/claims.csv",
+        "episodes/EP08/evidence/v001/source_manifest.json",
+        "episodes/EP08/planning/production_locked_v001/manifest.json",
+        "episodes/EP08/script/editorial_review_v001/EP08_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP09",
+      "topic": "换一个分母，排行榜就变了",
+      "local_entry": "docs/episodes/EP09.md",
+      "artifact": "tools/scale_and_support.py",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP09/evidence/v001/claims.csv",
+        "episodes/EP09/evidence/v001/source_manifest.json",
+        "episodes/EP09/planning/production_locked_v001/manifest.json",
+        "episodes/EP09/script/editorial_review_v001/EP09_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP10",
+      "topic": "AI便宜，便宜的是哪一笔账",
+      "local_entry": "docs/episodes/EP10.md",
+      "artifact": "templates/falsifiable_study.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP10/evidence/v001/claims.csv",
+        "episodes/EP10/evidence/v001/source_manifest.json",
+        "episodes/EP10/planning/production_locked_v001/manifest.json",
+        "episodes/EP10/script/editorial_review_v001/EP10_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP11",
+      "topic": "AI说任务完成，软件为什么不认",
+      "local_entry": "docs/episodes/EP11.md",
+      "artifact": "examples/assessment_invalid.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP11/evidence/v001/claims.csv",
+        "episodes/EP11/evidence/v001/source_manifest.json",
+        "episodes/EP11/planning/production_locked_v001/manifest.json",
+        "episodes/EP11/script/editorial_review_v001/EP11_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP12",
+      "topic": "把要求写清楚，AI就一定能做好吗",
+      "local_entry": "docs/episodes/EP12.md",
+      "artifact": "examples/analysis.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP12/evidence/v001/claims.csv",
+        "episodes/EP12/evidence/v001/source_manifest.json",
+        "episodes/EP12/planning/production_locked_v001/manifest.json",
+        "episodes/EP12/script/editorial_review_v001/EP12_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP13",
+      "topic": "多请几个AI裁判，能省掉核验吗",
+      "local_entry": "docs/episodes/EP13.md",
+      "artifact": "templates/human_verification.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP13/evidence/v001/claims.csv",
+        "episodes/EP13/evidence/v001/source_manifest.json",
+        "episodes/EP13/planning/production_locked_v001/manifest.json",
+        "episodes/EP13/script/editorial_review_v001/EP13_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP14",
+      "topic": "五颗星，真的比四颗星强多少",
+      "local_entry": "docs/episodes/EP14.md",
+      "artifact": "tools/scale_and_support.py",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP14/evidence/v001/claims.csv",
+        "episodes/EP14/evidence/v001/source_manifest.json",
+        "episodes/EP14/planning/production_locked_v001/manifest.json",
+        "episodes/EP14/script/editorial_review_v001/EP14_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP15",
+      "topic": "把差距拆开，就找到原因了吗",
+      "local_entry": "docs/episodes/EP15.md",
+      "artifact": "tools/scale_and_support.py",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP15/evidence/v001/claims.csv",
+        "episodes/EP15/evidence/v001/source_manifest.json",
+        "episodes/EP15/planning/production_locked_v001/manifest.json",
+        "episodes/EP15/script/editorial_review_v001/EP15_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP16",
+      "topic": "怎样提出一个真的可能被推翻的想法",
+      "local_entry": "docs/episodes/EP16.md",
+      "artifact": "templates/falsifiable_study.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP16/evidence/v001/claims.csv",
+        "episodes/EP16/evidence/v001/source_manifest.json",
+        "episodes/EP16/planning/production_locked_v001/manifest.json",
+        "episodes/EP16/script/editorial_review_v001/EP16_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP17",
+      "topic": "人也拿不准时，怎样核验AI",
+      "local_entry": "docs/episodes/EP17.md",
+      "artifact": "templates/human_verification.json",
+      "artifact_state": "template_not_executed",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP17/evidence/v001/claims.csv",
+        "episodes/EP17/evidence/v001/source_manifest.json",
+        "episodes/EP17/planning/production_locked_v001/manifest.json",
+        "episodes/EP17/script/editorial_review_v001/EP17_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP18",
+      "topic": "表格对得上，记录就一定对吗",
+      "local_entry": "docs/episodes/EP18.md",
+      "artifact": "examples/audit.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP18/evidence/v001/claims.csv",
+        "episodes/EP18/evidence/v001/source_manifest.json",
+        "episodes/EP18/planning/production_locked_v001/manifest.json",
+        "episodes/EP18/script/editorial_review_v001/EP18_口播稿.txt"
+      ]
+    },
+    {
+      "episode": "EP19",
+      "topic": "AI装进旧设备，哪些本事不能丢",
+      "local_entry": "docs/episodes/EP19.md",
+      "artifact": "examples/schedule.json",
+      "artifact_state": "runnable_synthetic",
+      "remote_url": null,
+      "git_ref": "v0.1.0-offline",
+      "source_refs": [
+        "episodes/EP19/evidence/v001/claims.csv",
+        "episodes/EP19/evidence/v001/source_manifest.json",
+        "episodes/EP19/planning/production_locked_v001/manifest.json",
+        "episodes/EP19/script/editorial_review_v001/EP19_口播稿.txt",
+        "episodes/EP19/planning/production_locked_v001/source_material_binding.json"
+      ]
+    }
+  ]
+}

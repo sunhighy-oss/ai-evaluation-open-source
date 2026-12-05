@@ -1,0 +1,10 @@
+{
+  "findings": [
+    "response_missing",
+    "unexplained_derivation:score"
+  ],
+  "local_links_pass": false,
+  "weight_identity": "unknown",
+  "accuracy_eligible": false,
+  "scope": "declared_links_only_no_authentication"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-05",
+  "phase": "local_offline_first_batch",
+  "git_ref": "v0.1.0-offline",
+  "remote_url": null,
+  "data_kind": "synthetic_teaching_only",
+  "implemented": [
+    "conditional_denominators_and_coverage",
+    "paired_binary_agreement_without_accuracy",
+    "record_and_equal_question_weights",
+    "finite_set_unknown_bounds",
+    "ordinal_recoding_and_arithmetic_decomposition",
+    "teaching_assessment_contract",
+    "limited_schedule_checker",
+    "declared_identity_and_field_revision_audit",
+    "20_episode_local_entries",
+    "source_hash_inventory_and_license_inventory",
+    "three_unexecuted_templates"
+  ],
+  "tested": [
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "passed",
+      "test_count": 28,
+      "python": "3.14.7"
+    },
+    {
+      "command": "python3 tools/check_examples.py",
+      "result": "passed",
+      "cases": 6,
+      "includes_expected_failures": true
+    },
+    {
+      "command": "python3 tools/scale_and_support.py",
+      "result": "passed",
+      "expected": "means [3,4] -> [5.5,4]; decomposition terms [0.5,-1,0.6] sum to own gap 0.1 within float tolerance"
+    },
+    {
+      "command": "python3 tools/verify_repository.py",
+      "result": "passed",
+      "scope": "local links, metadata, tracked text paths/types/sizes and private-path/key-header patterns"
+    },
+    {
+      "command": "git diff --cached --check",
+      "result": "passed"
+    },
+    {
+      "check": "source_manifest_recheck",
+      "files": 364,
+      "changed_since_inventory": 0
+    }
+  ],
+  "pending_verification": [
+    "EP02_corrected_narration_execution_by_production_session",
+    "public_redistribution_rights_for_any_future_historical_material",
+    "per_file_licenses_NOTICE_dependencies_before_future_code_extraction",
+    "other_Python_versions_and_clean_environment",
+    "maintainer_attribution_before_public_release"
+  ],
+  "not_executed": [
+    "paid_API_requests",
+    "model_downloads",
+    "historical_experiment_rerun",
+    "new_human_gold_labels",
+    "same_origin_miniaturization_study",
+    "full_cross_provider_study",
+    "full_manuscript_scientific_review",
+    "GitHub_repository_creation_or_push"
+  ],
+  "candidate_modules_not_delivered": [
+    "persistent_evaluation_recorder",
+    "historical_database_importer",
+    "production_API_execution_or_retry",
+    "full_research_statistics_package"
+  ],
+  "checks": {
+    "api_calls": 0,
+    "models_downloaded": 0,
+    "source_tree_modified": false,
+    "raw_historical_data_redistributed": false
+  },
+  "handoff": {
+    "production_reads": [
+      "OPEN_SOURCE_STATUS.json",
+      "EPISODE_LINKS.json"
+    ],
+    "production_files_edited": false
+  },
+  "validation_report": "docs/VALIDATION.md"
+}
