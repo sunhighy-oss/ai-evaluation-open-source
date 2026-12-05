@@ -1,0 +1,19 @@
+[
+  {
+    "record_id": "synthetic-r1",
+    "selected_attempt": "a1",
+    "request": {
+      "attempt_id": "a1",
+      "model": "teaching-model"
+    },
+    "response": null,
+    "fields": [
+      {
+        "name": "score",
+        "raw": null,
+        "derived": 5,
+        "revision": null
+      }
+    ]
+  }
+]

@@ -7,6 +7,8 @@ from pathlib import Path
 
 from .core import (strict_json, validate_assessment, check_schedule, audit_record,
                    labels_summary, agreement, weighted_scores, error_bounds, require)
+from .table import analyze_table
+from .templates import check_study, check_human, audit_batch
 
 
 def analyze(obj):
@@ -25,19 +27,25 @@ def analyze(obj):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="离线教学检查器；通过不认证任务成功或事实真值")
-    parser.add_argument("command", choices=["analyze", "assessment", "schedule", "audit"])
+    parser.add_argument("command", choices=["analyze", "assessment", "schedule", "audit",
+                                            "table", "study", "human", "audit-batch"])
     parser.add_argument("input", type=Path)
     args = parser.parse_args(argv)
     try:
-        obj = strict_json(args.input.read_text(encoding="utf-8"))
-        func = {"analyze": analyze, "assessment": validate_assessment,
-                "schedule": check_schedule, "audit": audit_record}[args.command]
-        result = func(obj)
+        if args.command == 'table':
+            result = analyze_table(args.input)
+        else:
+            obj = strict_json(args.input.read_text(encoding="utf-8"))
+            func = {"analyze": analyze, "assessment": validate_assessment,
+                    "schedule": check_schedule, "audit": audit_record,
+                    "study": check_study, "human": check_human, "audit-batch": audit_batch}[args.command]
+            result = func(obj)
     except (ValueError, TypeError, KeyError, OSError, OverflowError) as exc:
         print(json.dumps({"error": str(exc)}, ensure_ascii=False), file=sys.stderr)
         return 2
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
-    return 1 if result.get("rules_pass") is False or result.get("local_links_pass") is False else 0
+    return 1 if any(result.get(k) is False for k in
+                    ('rules_pass', 'local_links_pass', 'design_ready_for_review')) else 0
 
 
 if __name__ == "__main__":

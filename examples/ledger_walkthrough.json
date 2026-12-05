@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "run_id": "teaching-run-v2",
+    "data_kind": "synthetic_teaching",
+    "description": "离线教学演练，不是真实模型调用"
+  },
+  "tasks": [
+    {
+      "task_id": "t1",
+      "question_id": "q1-v1",
+      "model": "teaching-model",
+      "condition": "v1"
+    },
+    {
+      "task_id": "t2",
+      "question_id": "q2-v1",
+      "model": "teaching-model",
+      "condition": "v1"
+    },
+    {
+      "task_id": "t3",
+      "question_id": "q3-v1",
+      "model": "teaching-model",
+      "condition": "v1"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e1",
+      "task_id": "t1",
+      "kind": "attempt_started",
+      "payload": {
+        "attempt_id": "a1",
+        "request_ref": "synthetic-request-1"
+      }
+    },
+    {
+      "event_id": "e2",
+      "task_id": "t1",
+      "kind": "attempt_finished",
+      "payload": {
+        "attempt_id": "a1",
+        "state": "responded",
+        "response_ref": "synthetic-response-1",
+        "actor": "demo",
+        "reason": "合成已返回状态"
+      }
+    },
+    {
+      "event_id": "e3",
+      "task_id": "t1",
+      "kind": "assessment_recorded",
+      "payload": {
+        "attempt_id": "a1",
+        "assessment": {
+          "status": "accepted",
+          "score_state": "assessed",
+          "score": 4,
+          "label": "negative",
+          "flag": false,
+          "feedback": "合成示例：按教学规则登记。"
+        }
+      }
+    },
+    {
+      "event_id": "e4",
+      "task_id": "t1",
+      "kind": "assessment_revised",
+      "payload": {
+        "assessment_event_id": "e3",
+        "replacement": {
+          "status": "accepted",
+          "score_state": "assessed",
+          "score": 4,
+          "label": "positive",
+          "flag": true,
+          "feedback": "合成示例：补充来源后修订为阳性，原值保留。"
+        },
+        "actor": "demo-reviewer",
+        "reason": "合成补证示例",
+        "rule_version": "teaching-v1"
+      }
+    },
+    {
+      "event_id": "e5",
+      "task_id": "t2",
+      "kind": "attempt_started",
+      "payload": {
+        "attempt_id": "a1",
+        "request_ref": null
+      }
+    },
+    {
+      "event_id": "e6",
+      "task_id": "t2",
+      "kind": "attempt_finished",
+      "payload": {
+        "attempt_id": "a1",
+        "state": "unknown",
+        "response_ref": null,
+        "actor": "demo",
+        "reason": "合成未知完成状态，未补发"
+      }
+    }
+  ]
+}

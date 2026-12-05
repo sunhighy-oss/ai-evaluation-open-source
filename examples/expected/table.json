@@ -1,0 +1,121 @@
+{
+  "input_sha256": "8ef772a688c20914a9fe5cda80b39fe6c54b4bb9382d26fe41e3932fdce28701",
+  "rows": 8,
+  "summaries": [
+    {
+      "data_kind": "synthetic_teaching",
+      "language": "zh",
+      "model": "teaching-model",
+      "condition": "A",
+      "total": 4,
+      "positive": 1,
+      "negative": 1,
+      "unknown": 2,
+      "not_applicable": 0,
+      "determinate_coverage": {
+        "numerator": 2,
+        "denominator": 4,
+        "value": 0.5
+      },
+      "conditional_positive_rate": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      },
+      "score_weights": {
+        "records": 3,
+        "question_ids": 2,
+        "record_mean": 2.3333333333333335,
+        "equal_question_mean": 3
+      }
+    },
+    {
+      "data_kind": "synthetic_teaching",
+      "language": "zh",
+      "model": "teaching-model",
+      "condition": "B",
+      "total": 4,
+      "positive": 1,
+      "negative": 1,
+      "unknown": 2,
+      "not_applicable": 0,
+      "determinate_coverage": {
+        "numerator": 2,
+        "denominator": 4,
+        "value": 0.5
+      },
+      "conditional_positive_rate": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      },
+      "score_weights": {
+        "records": 2,
+        "question_ids": 2,
+        "record_mean": 4,
+        "equal_question_mean": 4
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "data_kind": "synthetic_teaching",
+      "language": "zh",
+      "model": "teaching-model",
+      "condition_a": "A",
+      "condition_b": "B",
+      "common_binary_record_ids": [
+        "r1"
+      ],
+      "union_record_ids": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "missing_from_a": [],
+      "missing_from_b": [],
+      "planned_pairs": 4,
+      "common_binary_coverage": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      },
+      "agreement": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "accuracy": null,
+      "positive_gap_decomposition": {
+        "own_gap": 0,
+        "terms": [
+          -0.5,
+          0,
+          0.5
+        ],
+        "scope": "arithmetic_identity_not_causal_explanation"
+      },
+      "common_score_record_ids": [
+        "r1",
+        "r3"
+      ],
+      "common_score_weights": {
+        "A": {
+          "records": 2,
+          "question_ids": 2,
+          "record_mean": 3,
+          "equal_question_mean": 3
+        },
+        "B": {
+          "records": 2,
+          "question_ids": 2,
+          "record_mean": 4,
+          "equal_question_mean": 4
+        }
+      }
+    }
+  ],
+  "accuracy": null,
+  "scope": "explicit_record_ids_no_semantic_or_service_identity_certification"
+}

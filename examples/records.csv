@@ -1,0 +1,9 @@
+record_id,question_id,language,model,condition,data_kind,generation_state,label,score
+r1,q1-v1,zh,teaching-model,A,synthetic_teaching,responded,positive,1
+r2,q1-v1,zh,teaching-model,A,synthetic_teaching,responded,negative,1
+r3,q2-v1,zh,teaching-model,A,synthetic_teaching,responded,unknown,5
+r4,q3-v1,zh,teaching-model,A,synthetic_teaching,technical_failure,unknown,
+r1,q1-v1,zh,teaching-model,B,synthetic_teaching,responded,positive,4
+r2,q1-v1,zh,teaching-model,B,synthetic_teaching,responded,unknown,
+r3,q2-v1,zh,teaching-model,B,synthetic_teaching,responded,negative,4
+r4,q3-v1,zh,teaching-model,B,synthetic_teaching,technical_failure,unknown,

@@ -1,0 +1,7 @@
+{
+  "structure_pass": true,
+  "finding": "contradicted",
+  "independence": "declared_unexposed_not_certified",
+  "factual_accuracy": null,
+  "scope": "record_completeness_not_evidence_authentication"
+}

@@ -24,3 +24,5 @@ python3 -m eval_examples audit examples/audit.json
 教学版`assessment`恰好接受6个字段：status、score_state、score、label、flag、feedback。它不是原工程评测协议的兼容实现。`accepted`可以保留unknown；`refused`和`unassessable`不得带分数或二元标签。分数用整数1—5，布尔值不当整数；unknown和not_applicable用null。它不核验反馈的真实性，也不要求总分和事实标签机械对应。
 
 审计输入的`request`与`response`可以为null；否则只含attempt_id和model。`fields`逐项保留raw、derived和revision；变化需要actor、reason和rule_version。工具只检查声明是否完整，不能核实修订理由是否真实，也不保存不可篡改日志。没有变化不代表原始值正确。排程时间使用同一任意单位，区间按左闭右开解释。
+
+第二批入口见[本地记录器](LEDGER.md)及[表格分析与核验](TABLES_AND_REVIEW.md)。`tools/check_examples.py`当前共12组固定输出；新增命令均只处理明确提供的本地文件，数据库初始化不会覆盖已有文件。

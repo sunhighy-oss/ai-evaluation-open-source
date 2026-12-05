@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "record_id": "synthetic-r1",
+      "findings": [
+        "response_missing",
+        "unexplained_derivation:score"
+      ],
+      "local_links_pass": false,
+      "weight_identity": "unknown",
+      "accuracy_eligible": false,
+      "scope": "declared_links_only_no_authentication"
+    }
+  ],
+  "total": 1,
+  "records_with_findings": 1,
+  "local_links_pass": false,
+  "accuracy": null
+}

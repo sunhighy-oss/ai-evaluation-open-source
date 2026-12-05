@@ -1,0 +1,17 @@
+{
+  "design_ready_for_review": false,
+  "missing": [
+    "hypothesis",
+    "prediction",
+    "falsifying_observation",
+    "baseline_and_changed_factors",
+    "primary_endpoint_and_denominator",
+    "semantic_equivalence_check",
+    "stopping_and_unknown_rules",
+    "resource_and_verification_costs",
+    "competing_explanations",
+    "task_cluster_confirmation_ids"
+  ],
+  "executed": false,
+  "scope": "declared_structure_only_not_preregistration_or_experiment"
+}

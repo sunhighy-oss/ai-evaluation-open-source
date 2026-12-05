@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_teaching",
+  "claim_id": "claim-1",
+  "claim_text": "给定合成材料写金额200。",
+  "task_scope": "封闭完整合成材料，实际写金额100。",
+  "source_version_and_date": "synthetic-document-v1, 2026-12-05",
+  "source_excerpt_locator": "line 1: 金额100",
+  "source_completeness": "complete",
+  "reviewer_exposure_to_model_judgment": "unexposed",
+  "initial_independent_values": [
+    {
+      "reviewer_id": "teaching-reviewer-1",
+      "finding": "contradicted",
+      "evidence_ref": "synthetic-document-v1:line1"
+    }
+  ],
+  "adjudication": null,
+  "finding": "contradicted",
+  "missing_evidence": [],
+  "permitted_inference_scope": "仅核验给定材料的引用，不推断现实金额。"
+}

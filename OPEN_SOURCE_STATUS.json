@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-05",
-  "phase": "published_offline_first_batch",
-  "git_ref": "v0.1.0-offline",
+  "phase": "offline_second_batch_ready_for_publish",
+  "git_ref": "v0.2.0-offline",
   "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "data_kind": "synthetic_teaching_only",
   "implemented": [
@@ -16,44 +16,41 @@
     "declared_identity_and_field_revision_audit",
     "20_episode_local_entries",
     "source_hash_inventory_and_license_inventory",
-    "three_unexecuted_templates"
+    "three_unexecuted_templates",
+    "append_only_local_SQLite_ledger",
+    "transactional_idempotent_task_and_event_recording",
+    "explicit_unknown_completion_resolution",
+    "raw_assessment_and_revision_history",
+    "strict_identity_CSV_adapter_and_stratified_analysis",
+    "separate_binary_and_score_common_support",
+    "batch_declared_provenance_audit",
+    "human_verification_structure_checker",
+    "unexecuted_study_structure_and_cluster_isolation_checker",
+    "three_attributed_standard_library_helper_extractions",
+    "contribution_and_issue_reporting_guide",
+    "GitHub_Actions_cross_platform_matrix_configuration"
   ],
   "tested": [
     {
       "command": "python3 -m unittest discover -s tests -v",
       "result": "passed",
-      "test_count": 28,
+      "test_count": 70,
       "python": "3.14.7"
     },
     {
       "command": "python3 tools/check_examples.py",
       "result": "passed",
-      "cases": 6,
+      "cases": 12,
       "includes_expected_failures": true
-    },
-    {
-      "command": "python3 tools/scale_and_support.py",
-      "result": "passed",
-      "expected": "means [3,4] -> [5.5,4]; decomposition terms [0.5,-1,0.6] sum to own gap 0.1 within float tolerance"
     },
     {
       "command": "python3 tools/verify_repository.py",
       "result": "passed",
-      "scope": "local links, metadata, tracked text paths/types/sizes and private-path/key-header patterns"
+      "scope": "metadata, source/extraction indices, all local Markdown links and tracked file review"
     },
     {
-      "command": "git diff --cached --check",
+      "command": "git diff --check",
       "result": "passed"
-    },
-    {
-      "check": "source_manifest_recheck",
-      "files": 364,
-      "changed_since_inventory": 0
-    },
-    {
-      "check": "github_public_repository_and_tagged_episode_paths",
-      "result": "passed",
-      "episode_entries": 20
     }
   ],
   "pending_verification": [
@@ -73,7 +70,6 @@
     "full_manuscript_scientific_review"
   ],
   "candidate_modules_not_delivered": [
-    "persistent_evaluation_recorder",
     "historical_database_importer",
     "production_API_execution_or_retry",
     "full_research_statistics_package"
@@ -91,13 +87,24 @@
     ],
     "production_files_edited": false
   },
-  "validation_report": "docs/VALIDATION.md",
+  "validation_report": "docs/VALIDATION_V020.md",
   "publication": {
-    "state": "public_repository_and_content_tag_verified",
+    "state": "v0.2_prepared_remote_tag_verification_pending",
     "branch": "main",
-    "content_tag": "v0.1.0-offline",
-    "content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
-    "verification": "Unauthenticated GitHub API confirmed public visibility, branch/tag commits and all 20 episode paths in tagged tree. Link metadata is maintained on main; original content tag is unchanged.",
-    "verified_episode_entries": 20
+    "content_tag": "v0.2.0-offline",
+    "content_commit": null,
+    "previous_verified_content_tag": "v0.1.0-offline",
+    "previous_verified_content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
+    "verified_episode_entries": 0
+  },
+  "ci": {
+    "state": "configured_not_yet_run",
+    "matrix": [
+      "ubuntu Python 3.9",
+      "ubuntu Python 3.11",
+      "ubuntu Python 3.14",
+      "windows Python 3.14",
+      "macos Python 3.14"
+    ]
   }
 }

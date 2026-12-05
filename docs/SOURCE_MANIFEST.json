@@ -2925,5 +2925,15 @@
       "scope": "EP19_C07_selected_configuration_paragraph_and_EP02_record_counts_only",
       "redistributed": false
     }
+  ],
+  "extracted_code": [
+    {
+      "source": "research",
+      "path": "results/paper/src/edge_eval/common.py",
+      "sha256": "20a3799b06f66700f97280c5fd627c187bce944d042619064f85e8ce39f090d5",
+      "bytes": 5935,
+      "scope": "v0.2 extraction of canonical,digest,file_hash only; static read; Apache-2.0 root license and relevant ancestor notices checked",
+      "redistributed": "selected_three_helpers_adapted_with_attribution"
+    }
   ]
 }

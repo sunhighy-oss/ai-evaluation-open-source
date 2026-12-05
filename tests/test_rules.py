@@ -176,7 +176,7 @@ class IntegrationTests(unittest.TestCase):
         result = subprocess.run([sys.executable, 'tools/check_examples.py'], cwd=ROOT,
                                 capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        self.assertEqual(result.stdout.count('PASS'), 6)
+        self.assertEqual(result.stdout.count('PASS'), 12)
 
     def test_cli_invalid_input(self):
         for command in ['analyze', 'assessment', 'schedule', 'audit']:

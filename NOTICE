@@ -1,0 +1,12 @@
+AI evaluation offline companion tools
+
+eval_examples/integrity.py adapts canonical, digest and file_hash from
+results/paper/src/edge_eval/common.py of the author-provided research project.
+The source project's root Apache-2.0 license carries:
+Copyright (c) 2026 Aaryan Karlapalem
+The original license and attribution are retained in licenses/source-Apache-2.0.txt.
+The selected source file has no additional copyright header; no nested LICENSE
+or NOTICE was found in its ancestor directories up to that research root.
+Only the three standard-library helpers were extracted. Other modules here are
+new teaching implementations. Source bytes and extraction scope are recorded
+in docs/SOURCE_MANIFEST.json and docs/IMPLEMENTATION_INVENTORY.md.

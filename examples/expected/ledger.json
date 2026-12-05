@@ -1,0 +1,42 @@
+{
+  "data_kind": "synthetic_teaching",
+  "summaries": [
+    {
+      "model": "teaching-model",
+      "condition": "v1",
+      "total": 3,
+      "positive": 1,
+      "negative": 0,
+      "unknown": 2,
+      "not_applicable": 0,
+      "determinate_coverage": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333333333333333
+      },
+      "conditional_positive_rate": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    }
+  ],
+  "states": {
+    "t1": "responded",
+    "t2": "unknown",
+    "t3": "planned"
+  },
+  "raw_labels": {
+    "t1": [
+      "negative"
+    ],
+    "t2": [],
+    "t3": []
+  },
+  "effective_labels": {
+    "t1": "positive",
+    "t2": "unknown",
+    "t3": "unknown"
+  },
+  "accuracy": null
+}

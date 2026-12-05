@@ -1,0 +1,30 @@
+{
+  "kind": "proposed_design_not_executed",
+  "hypothesis": "合成设计：保持内容后长度仍与规则失败相关。",
+  "prediction": "固定题目和内容，扩写组的约束违规率更高。",
+  "falsifying_observation": "若差异为零或反向，则不支持预期。",
+  "competing_explanations": [
+    "题目难度",
+    "内容改变"
+  ],
+  "baseline_and_changed_factors": "同一内容基线与扩写；只拟改变表达长度。",
+  "held_constant_factors": [
+    "题目",
+    "协议",
+    "工具预算"
+  ],
+  "untraceable_factors": [],
+  "task_cluster_development_ids": [
+    "dev-q1"
+  ],
+  "task_cluster_confirmation_ids": [
+    "confirm-q2"
+  ],
+  "primary_endpoint_and_denominator": "预先圈定任务中的可执行约束失败数/全部计划任务；未知单列。",
+  "semantic_equivalence_check": "独立核验扩写未加入新主张、压缩未删除错误。",
+  "stopping_and_unknown_rules": "仅演示方案；缺参照即暂停，未知不填阴性。",
+  "resource_and_verification_costs": "分别登记生成与语义核验成本；本例不执行。",
+  "planned_model_calls": 0,
+  "executed_model_calls": 0,
+  "observed_results": null
+}
