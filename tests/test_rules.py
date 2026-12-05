@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def fixture(name):
-    return json.loads((ROOT / 'examples' / (name + '.json')).read_text())
+    return json.loads((ROOT / 'examples' / (name + '.json')).read_text(encoding='utf-8'))
 
 
 class StatisticsTests(unittest.TestCase):
@@ -174,7 +174,7 @@ class CheckerTests(unittest.TestCase):
 class IntegrationTests(unittest.TestCase):
     def test_reviewed_golden_outputs_and_exit_codes(self):
         result = subprocess.run([sys.executable, 'tools/check_examples.py'], cwd=ROOT,
-                                capture_output=True, text=True)
+                                capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertEqual(result.stdout.count('PASS'), 12)
 
@@ -182,12 +182,12 @@ class IntegrationTests(unittest.TestCase):
         for command in ['analyze', 'assessment', 'schedule', 'audit']:
             result = subprocess.run([sys.executable, '-m', 'eval_examples', command,
                                      'examples/expected/assessment.json'], cwd=ROOT,
-                                    capture_output=True, text=True)
+                                    capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(result.returncode, 2)
             self.assertIn('error', json.loads(result.stderr))
 
     def test_episode_index_complete_and_local(self):
-        d = json.loads((ROOT / 'EPISODE_LINKS.json').read_text())
+        d = json.loads((ROOT / 'EPISODE_LINKS.json').read_text(encoding='utf-8'))
         self.assertEqual([r['episode'] for r in d['episodes']], [f'EP{i:02}' for i in range(20)])
         for row in d['episodes']:
             expected = (d['remote_url'] + '/blob/' + row['git_ref'] + '/' + row['local_entry']) if d['remote_url'] else None

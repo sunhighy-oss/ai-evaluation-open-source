@@ -8,10 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from eval_examples.ledger import create, add_task, append, report
 from eval_examples.core import strict_json
+from eval_examples.io_utils import utf8_output
 
 
 def demo():
-    data = strict_json((ROOT / 'examples/ledger_walkthrough.json').read_text())
+    data = strict_json((ROOT / 'examples/ledger_walkthrough.json').read_text(encoding='utf-8'))
     with tempfile.TemporaryDirectory() as directory:
         path = Path(directory) / 'teaching.sqlite'
         create(path, data['metadata'])
@@ -29,4 +30,5 @@ def demo():
 
 
 if __name__ == '__main__':
+    utf8_output()
     print(json.dumps(demo(), ensure_ascii=False, indent=2))

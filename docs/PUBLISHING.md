@@ -9,4 +9,4 @@
 5. 已推送本地审阅版本并核验真实URL与commit/tag对应关系；`OPEN_SOURCE_STATUS.json`、`EPISODE_LINKS.json`已回填真实链接。节目制作会话读取main上的这两个文件，自行改节目说明。后续版本同样须先核验再更新链接。
 6. 发布后确定问题反馈方式、贡献规则和持续集成安排。v0.2已增加轻量记录器和三项辅助函数提取；历史数据自动导入、联网执行和全套研究统计包仍未实现，也不作为当前版本的已完成功能。
 
-v0.2增加GitHub Actions自动测试矩阵：Linux Python 3.9／3.11／3.14，Windows与macOS Python 3.14。使用官方[checkout](https://github.com/actions/checkout)与[setup-python](https://github.com/actions/setup-python)文档中的v7，权限仅contents:read；测试阶段不调用模型服务。CI本身需要GitHub网络及Python环境准备，不把其环境下载计作模型下载，也不称本地离线。运行结果另记验证记录。
+v0.2增加GitHub Actions自动测试矩阵：Ubuntu24.04 Python 3.9／3.11／3.14，Windows与macOS Python 3.14。使用官方[checkout](https://github.com/actions/checkout)与[setup-python](https://github.com/actions/setup-python)文档中的v7，权限仅contents:read；测试阶段不调用模型服务。CI本身需要GitHub网络及Python环境准备，不把其环境下载计作模型下载，也不称本地离线。运行结果另记验证记录。

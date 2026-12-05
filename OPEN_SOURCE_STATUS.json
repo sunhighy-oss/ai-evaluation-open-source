@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-05",
-  "phase": "offline_second_batch_ready_for_publish",
-  "git_ref": "v0.2.0-offline",
+  "phase": "offline_second_batch_patch_ready_for_publish",
+  "git_ref": "v0.2.1-offline",
   "remote_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source",
   "data_kind": "synthetic_teaching_only",
   "implemented": [
@@ -34,7 +34,7 @@
     {
       "command": "python3 -m unittest discover -s tests -v",
       "result": "passed",
-      "test_count": 70,
+      "test_count": 71,
       "python": "3.14.7"
     },
     {
@@ -51,6 +51,11 @@
     {
       "command": "git diff --check",
       "result": "passed"
+    },
+    {
+      "command": "python3 -X warn_default_encoding -W error::EncodingWarning -m unittest discover -s tests -q",
+      "result": "passed",
+      "test_count": 71
     }
   ],
   "pending_verification": [
@@ -89,20 +94,25 @@
   },
   "validation_report": "docs/VALIDATION_V020.md",
   "publication": {
-    "state": "v0.2_prepared_remote_tag_verification_pending",
+    "state": "v0.2.1_prepared_remote_tag_verification_pending",
     "branch": "main",
-    "content_tag": "v0.2.0-offline",
+    "content_tag": "v0.2.1-offline",
     "content_commit": null,
     "previous_verified_content_tag": "v0.1.0-offline",
     "previous_verified_content_commit": "ccce27690a8b11cdd75747384dae517a418bc253",
     "verified_episode_entries": 0
   },
   "ci": {
-    "state": "configured_not_yet_run",
+    "state": "v0.2_initial_run_failed_patch_pending",
+    "initial_run_url": "https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47482886224",
+    "initial_failures": [
+      "Python3.9 setup unavailable on Ubuntu26.04",
+      "Windows repository file-check step failed; default text encodings removed and LF checkout enforced"
+    ],
     "matrix": [
-      "ubuntu Python 3.9",
-      "ubuntu Python 3.11",
-      "ubuntu Python 3.14",
+      "ubuntu-24.04 Python 3.9",
+      "ubuntu-24.04 Python 3.11",
+      "ubuntu-24.04 Python 3.14",
       "windows Python 3.14",
       "macos Python 3.14"
     ]

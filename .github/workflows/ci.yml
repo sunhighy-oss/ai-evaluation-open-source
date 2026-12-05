@@ -12,11 +12,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             python: '3.9'
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             python: '3.11'
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             python: '3.14'
           - os: windows-latest
             python: '3.14'
@@ -32,5 +32,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python tools/verify_repository.py
+      - run: python -X warn_default_encoding -W error::EncodingWarning tools/verify_repository.py
       - run: python tools/check_examples.py
       - run: python -m unittest discover -s tests -v

@@ -1,6 +1,7 @@
 import copy
 from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 from pathlib import Path
 import sqlite3
 import subprocess
@@ -18,7 +19,7 @@ class LedgerTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.path = Path(self.temp.name) / 'ledger.sqlite'
-        self.data = json.loads((ROOT / 'examples/ledger_walkthrough.json').read_text())
+        self.data = json.loads((ROOT / 'examples/ledger_walkthrough.json').read_text(encoding='utf-8'))
         ledger.create(self.path, self.data['metadata'])
         ledger.add_task(self.path, self.data['tasks'][0])
 
@@ -148,11 +149,11 @@ class LedgerTests(unittest.TestCase):
         self.assertFalse(path.exists())
 
     def test_cli_and_synthetic_demo_expected(self):
-        p = subprocess.run([sys.executable, 'tools/ledger_demo.py'], cwd=ROOT, capture_output=True, text=True)
+        p = subprocess.run([sys.executable, 'tools/ledger_demo.py'], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(p.returncode, 0, p.stderr)
-        self.assertEqual(json.loads(p.stdout), json.loads((ROOT / 'examples/expected/ledger.json').read_text()))
+        self.assertEqual(json.loads(p.stdout), json.loads((ROOT / 'examples/expected/ledger.json').read_text(encoding='utf-8')))
         p = subprocess.run([sys.executable, '-m', 'eval_examples.ledger', 'report', str(self.path)],
-                           cwd=ROOT, capture_output=True, text=True)
+                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertEqual(json.loads(p.stdout)['tasks'][0]['state'], 'planned')
 
@@ -164,7 +165,7 @@ class LedgerTests(unittest.TestCase):
             if data is not None:
                 input_path.write_text(json.dumps(data), encoding='utf-8')
                 args.append(str(input_path))
-            result = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
+            result = subprocess.run(args, cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(result.returncode, 0, result.stderr)
             return json.loads(result.stdout)
         call('init', self.data['metadata'])
@@ -172,3 +173,11 @@ class LedgerTests(unittest.TestCase):
         for event in self.data['events'][:4]: call('event', event)
         self.assertFalse(call('event', self.data['events'][3])['appended'])
         self.assertEqual(call('report')['tasks'][0]['effective_label'], 'positive')
+
+    def test_legacy_terminal_encoding_does_not_corrupt_chinese_json(self):
+        self.fill()
+        result = subprocess.run([sys.executable, '-m', 'eval_examples.ledger', 'report', str(self.path)],
+                                cwd=ROOT, capture_output=True, text=True, encoding='utf-8',
+                                env={**os.environ, 'PYTHONIOENCODING': 'ascii'})
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)['metadata']['description'], self.data['metadata']['description'])

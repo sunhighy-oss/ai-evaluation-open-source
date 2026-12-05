@@ -9,6 +9,7 @@ from .core import (strict_json, validate_assessment, check_schedule, audit_recor
                    labels_summary, agreement, weighted_scores, error_bounds, require)
 from .table import analyze_table
 from .templates import check_study, check_human, audit_batch
+from .io_utils import utf8_output
 
 
 def analyze(obj):
@@ -26,6 +27,7 @@ def analyze(obj):
 
 
 def main(argv=None):
+    utf8_output()
     parser = argparse.ArgumentParser(description="离线教学检查器；通过不认证任务成功或事实真值")
     parser.add_argument("command", choices=["analyze", "assessment", "schedule", "audit",
                                             "table", "study", "human", "audit-batch"])

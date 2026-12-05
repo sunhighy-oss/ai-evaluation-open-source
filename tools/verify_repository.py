@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def verify():
-    index = json.loads((ROOT / 'EPISODE_LINKS.json').read_text())
-    status = json.loads((ROOT / 'OPEN_SOURCE_STATUS.json').read_text())
+    index = json.loads((ROOT / 'EPISODE_LINKS.json').read_text(encoding='utf-8'))
+    status = json.loads((ROOT / 'OPEN_SOURCE_STATUS.json').read_text(encoding='utf-8'))
     base = status['remote_url']
     assert base == index['remote_url']
     assert base is None or base == 'https://github.com/sunhighy-oss/ai-evaluation-open-source'
@@ -24,12 +24,12 @@ def verify():
     for path in ROOT.rglob('*.md'):
         if '.git' in path.parts:
             continue
-        for target in re.findall(r'\]\(([^)]+)\)', path.read_text()):
+        for target in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf-8')):
             if '://' in target or target.startswith('#'):
                 continue
             linked = (path.parent / target.split('#')[0]).resolve()
             assert linked.is_relative_to(ROOT) and linked.exists(), (path, target)
-    manifest = json.loads((ROOT / 'docs/SOURCE_MANIFEST.json').read_text())
+    manifest = json.loads((ROOT / 'docs/SOURCE_MANIFEST.json').read_text(encoding='utf-8'))
     for row in manifest['files']:
         assert not Path(row['path']).is_absolute()
         assert '..' not in Path(row['path']).parts
@@ -47,9 +47,9 @@ def verify():
         path = ROOT / name
         assert name != '开源项目会话交接.txt'
         assert not any(part in {'.venv', 'venv', '__pycache__', 'local'} for part in path.parts)
-        assert path.suffix in allowed or name in {'.gitignore', 'LICENSE', 'NOTICE'}, name
+        assert path.suffix in allowed or name in {'.gitignore', '.gitattributes', 'LICENSE', 'NOTICE'}, name
         assert path.stat().st_size < 250_000, name
-        text = path.read_text()
+        text = path.read_text(encoding='utf-8')
         assert not re.search(r'/(?:Users|Volumes)/', text), ('private absolute path', name)
         assert not re.search(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----', text), name
     print(json.dumps({'metadata_and_links': 'passed', 'tracked_text_files': len(files),

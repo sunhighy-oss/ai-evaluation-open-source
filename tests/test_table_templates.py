@@ -13,18 +13,18 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def load(name):
-    return json.loads((ROOT / 'examples' / (name + '.json')).read_text())
+    return json.loads((ROOT / 'examples' / (name + '.json')).read_text(encoding='utf-8'))
 
 
 class TableTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(); self.addCleanup(self.temp.cleanup)
         self.path = Path(self.temp.name) / 'input.csv'
-        with (ROOT / 'examples/records.csv').open() as f:
+        with (ROOT / 'examples/records.csv').open(encoding='utf-8') as f:
             self.rows = list(csv.DictReader(f))
 
     def write(self, rows, columns=COLUMNS):
-        with self.path.open('w', newline='') as f:
+        with self.path.open('w', newline='', encoding='utf-8') as f:
             writer = csv.DictWriter(f, fieldnames=columns)
             writer.writeheader(); writer.writerows(rows)
 
@@ -78,7 +78,7 @@ class TableTests(unittest.TestCase):
 
     def test_malformed_headers_and_empty_table(self):
         for content in ['record_id,record_id\na,b\n', ','.join(COLUMNS)+'\n', 'id,label\na,negative\n']:
-            self.path.write_text(content)
+            self.path.write_text(content, encoding='utf-8')
             with self.subTest(content=content), self.assertRaises(ValueError): analyze_table(self.path)
 
     def test_score_is_not_a_binary_label(self):
@@ -89,7 +89,7 @@ class TableTests(unittest.TestCase):
 
 class TemplateTests(unittest.TestCase):
     def test_blank_study_retains_missing_fields(self):
-        obj = json.loads((ROOT / 'templates/falsifiable_study.json').read_text())
+        obj = json.loads((ROOT / 'templates/falsifiable_study.json').read_text(encoding='utf-8'))
         self.assertFalse(check_study(obj)['design_ready_for_review'])
         self.assertIn('falsifying_observation', check_study(obj)['missing'])
 

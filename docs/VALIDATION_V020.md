@@ -13,3 +13,5 @@ CI矩阵已经配置为Linux Python 3.9／3.11／3.14及Windows／macOS Python 3
 本批提取仅涉及canonical、digest、file_hash三项标准库辅助函数；保存原根Apache-2.0许可与署名、源码字节摘要和修改说明。未复制其他源程序、历史回答、密钥、API信封、人工标签或节目材料。未执行新的模型请求、研究实验或历史数据库导入。
 
 旧`v0.1.0-offline`标签保留；本批计划使用独立`v0.2.0-offline`标签，各集固定链接随版本更新，发布后的验证与CI状态在main维护。
+
+补丁v0.2.1：初次[CI运行](https://github.com/sunhighy-oss/ai-evaluation-open-source/actions/runs/47482886224)中Linux3.11／3.14和macOS3.14通过，Python3.9在Ubuntu26.04找不到可用解释器，Windows在文件检查步骤失败。修复为Ubuntu24.04、显式UTF-8文本与子进程解码、UTF-8 JSON输出和LF检出；本地用EncodingWarning升级为异常复查，不再依赖默认文本编码。新增旧终端编码回归后，共71项测试和12组固定输出通过。补丁跨平台结果待下一次远端CI核验，不覆盖初次失败记录。

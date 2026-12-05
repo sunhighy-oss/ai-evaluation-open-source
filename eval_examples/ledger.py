@@ -14,6 +14,7 @@ import sys
 
 from .core import require, nonempty, strict_json, validate_assessment, labels_summary
 from .integrity import canonical, digest
+from .io_utils import utf8_output
 
 VERSION = 1
 APPLICATION_ID = 1095320908
@@ -179,6 +180,7 @@ def report(path):
 
 
 def main(argv=None):
+    utf8_output()
     p = argparse.ArgumentParser(description='本地追加式记录器；不发送请求、不自动重试')
     p.add_argument('command', choices=['init', 'task', 'event', 'report'])
     p.add_argument('database', type=Path)
